@@ -22,8 +22,10 @@ const galleryData = [
     { category: "infografika", file: "infografika/infografika_jensky_kostym1.jpg", title: "Инфографика (женский костюм)" },
     { category: "infografika", file: "infografika/infografika_jensky_kostym2.jpg", title: "Инфографика (женский костюм) 2" },
     { category: "infografika", file: "infografika/infografika_kompressor.jpg", title: "Инфографика (компрессор)" },
-    { category: "infografika", file: "infografika/infografika_pylesos.jpg", title: "Инфографика (пылесос)" },
     { category: "infografika", file: "infografika/kartochki_futbolki.jpg", title: "Визуализация товара" },
+    { category: "infografika", file: "infografika/kartochka_futbolki2.jpg", title: "Инфографика (набор футболок)", link: "https://vk.com/wall583102287_621" },
+    { category: "infografika", file: "infografika/infografika_pylesos.jpg", title: "Инфографика (пылесос)" },
+    
 
     // ФУД (images/food/)
     { category: "food", file: "food/food_banner_shaurmy.jpg", title: "Шаурма (баннер)" },
