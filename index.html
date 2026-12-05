@@ -920,17 +920,24 @@
         }
     }
 
-            prevBtn.onclick = () => {
-                currentIndex = (currentIndex - 1 + currentItems.length) % currentItems.length;
-                updateModal();
-            };
-            nextBtn.onclick = () => {
-                currentIndex = (currentIndex + 1) % currentItems.length;
-                updateModal();
-            };
+               prevBtn.onclick = () => {
+        const modalVideo = document.getElementById('modalVideo');
+        if (modalVideo) modalVideo.src = ''; // Останавливаем видео
+        currentIndex = (currentIndex - 1 + currentItems.length) % currentItems.length;
+        updateModal();
+    };
+    nextBtn.onclick = () => {
+        const modalVideo = document.getElementById('modalVideo');
+        if (modalVideo) modalVideo.src = ''; // Останавливаем видео
+        currentIndex = (currentIndex + 1) % currentItems.length;
+        updateModal();
+    };
 
-            closeBtn.onclick = () => modal.style.display = 'none';
-            window.onclick = (e) => { if (e.target === modal) modal.style.display = 'none'; };
+                closeBtn.onclick = () => {
+        modal.style.display = 'none';
+        const modalVideo = document.getElementById('modalVideo');
+        if (modalVideo) modalVideo.src = ''; // Останавливаем видео при закрытии
+    };
 
             // Инициализация (по умолчанию открываем Книги)
             document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
