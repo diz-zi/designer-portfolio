@@ -23,8 +23,7 @@ const galleryData = [
     { category: "infografika", file: "infografika/infografika_jensky_kostym2.jpg", title: "Инфографика (женский костюм) 2" },
     { category: "infografika", file: "infografika/infografika_kompressor.jpg", title: "Инфографика (компрессор)" },
     { category: "infografika", file: "infografika/kartochki_futbolki.jpg", title: "Визуализация товара" },
-    { category: "infografika", file: "infografika/kartochka_futbolki2.jpg", title: "Инфографика и анимация (набор футболок)", video: "https://vk.ru/video_ext.php?oid=583102287&id=456239083&hash=7230c8dfdf953d92ff" }
-    { category: "infografika", file: "infografika/infografika_pylesos.jpg", title: "Инфографика (пылесос)" },
+    { category: "infografika", file: "infografika/kartochka_futbolki2.jpg", title: "Анимация (набор футболок)", video: "https://vk.ru/video_ext.php?oid=583102287&id=456239083&hash=7230c8dfdf953d92ff" }
     
 
     // ФУД (images/food/)
