@@ -887,29 +887,35 @@
                 modal.style.display = 'block';
             }
 
-            function updateModal() {
-                const item = currentItems[currentIndex];
+                function updateModal() {
+        const item = currentItems[currentIndex];
+        const modalVideo = document.getElementById('modalVideo');
+        
+        // Сбрасываем все
+        modalImg.style.display = 'none';
+        modalVideo.style.display = 'none';
+        modalVideo.src = '';
 
-                // Показываем превью
-                modalImg.src = `images/${item.file}`;
-                modalCaption.textContent = item.title;
-
-                // Если есть ссылка, показываем кнопку
-                if (item.link) {
-                    modalLink.href = item.link;
-                    modalLink.style.display = 'inline-block';
-                } else {
-                    modalLink.style.display = 'none';
-                }
-
-                if (currentItems.length <= 1) {
-                    prevBtn.style.display = 'none';
-                    nextBtn.style.display = 'none';
-                } else {
-                    prevBtn.style.display = 'flex';
-                    nextBtn.style.display = 'flex';
-                }
-            }
+        if (item.video) {
+            // Если это видео — показываем iframe
+            modalVideo.src = item.video;
+            modalVideo.style.display = 'block';
+        } else {
+            // Если картинка — показываем img
+            modalImg.src = `images/${item.file}`;
+            modalImg.style.display = 'block';
+        }
+        
+        modalCaption.textContent = item.title;
+        
+        if (currentItems.length <= 1) {
+            prevBtn.style.display = 'none';
+            nextBtn.style.display = 'none';
+        } else {
+            prevBtn.style.display = 'flex';
+            nextBtn.style.display = 'flex';
+        }
+    }
 
             prevBtn.onclick = () => {
                 currentIndex = (currentIndex - 1 + currentItems.length) % currentItems.length;
