@@ -1,0 +1,78 @@
+const galleryData = [
+    // КНИГИ (images/books/)
+    { category: "books", file: "books/cover_svoboda_vybora.jpg", title: "Дизайн обложки книги (психология)" },
+    { category: "books", file: "books/cover_ninja_journal.jpg", title: "Дизайн обложки журнала" },
+    { category: "books", file: "books/cover_granicy_razuma.jpg", title: "Дизайн обложки книги (научпоп)" },
+    { category: "books", file: "books/cover_kto_ukral_varenye.jpg", title: "Дизайн обложки детской книги (серия Лесные истории)" },
+    { category: "books", file: "books/cover_pirozhok_dlya_druga.jpg", title: "Дизайн обложки детской книги (серия Лесные истории)" },
+    { category: "books", file: "books/cover_sladkiy_perepoloh.jpg", title: "Дизайн обложки детской книги (серия Лесные истории)" },
+    { category: "books", file: "books/cover_malinovaya_tayna.jpg", title: " Дизайн обложки детской книги (серия Лесные истории)" },
+    { category: "books", file: "books/cover_morozko.jpg", title: "Дизайн обложки детской книги (серия Сказки)" },
+    { category: "books", file: "books/cover_russkie_skazki.jpg", title: "Дизайн обложки детской книги (серия Сказки)" },
+    { category: "books", file: "books/cover_ananasovy_tresh.jpg", title: "Дизайн обложки книги (иронический детектив)" },
+    { category: "books", file: "books/cover_smotri_v_glaza.jpg", title: "Дизайн обложки книги (философия)" },
+    { category: "books", file: "books/cover_soleny_shelk.jpg", title: "Дизайн обложки книги (исторический роман)" },
+
+
+    // БАННЕРЫ (images/banners/)
+    { category: "banners", file: "banners/banner_01.jpg", title: "Баннеры юбилейные" },
+    { category: "banners", file: "banners/banner_02.jpg", title: "Баннер к Дню защиты детей" },
+
+    // ИНФОГРАФИКА (images/infografika/)
+    { category: "infografika", file: "infografika/infografika_jensky_kostym1.jpg", title: "Инфографика (женский костюм)" },
+    { category: "infografika", file: "infografika/infografika_jensky_kostym2.jpg", title: "Инфографика (женский костюм) 2" },
+    { category: "infografika", file: "infografika/infografika_kompressor.jpg", title: "Инфографика (компрессор)" },
+    { category: "infografika", file: "infografika/infografika_pylesos.jpg", title: "Инфографика (пылесос)" },
+    { category: "infografika", file: "infografika/kartochki_futbolki.jpg", title: "Визуализация товара" },
+
+    // ФУД (images/food/)
+    { category: "food", file: "food/food_banner_shaurmy.jpg", title: "Шаурма (баннер)" },
+    { category: "food", file: "food/food_banner_shaurmy_2.jpg", title: "Шаурма (баннер) 2" },
+    { category: "food", file: "food/food_banner_shaurmy_3.jpg", title: "Шаурма (баннер) 3" },
+    { category: "food", file: "food/food_brending.jpg", title: "Брендинг (фуд)" },
+    { category: "food", file: "food/food_recept_shaurmy.jpg", title: "Фуд-инфографика (Шаурма с курицей)" },
+    { category: "food", file: "food/food_recept_shaurmy2.jpg", title: "Фуд-инфографика (Шаурма с шашлыком из говядины)" },
+    { category: "food", file: "food/food_sous_barbekyu.jpg", title: "Фуд-инфографика (Соус Барбекю)" },
+    { category: "food", file: "food/food_sous_chesnochny.jpg", title: "Фуд-инфографика (Чесночный соус)" },
+    { category: "food", file: "food/food_sous_ostry.jpg", title: "Фуд-инфографика (Острый соус)" },
+    { category: "food", file: "food/food_sous_syrny.jpg", title: "Фуд-инфографика (Сырный соус)" },
+
+    // ДЕТСКОЕ (images/kids/)
+    { category: "kids", file: "kids/kids_konik_gorbunok.jpg", title: " Развивающий плакат Конёк-Горбунок" },
+    { category: "kids", file: "kids/kids_rasrkaska_preview.jpg", title: "Раскраска «Дождик в лесу»", link: "pages/raskraska.html" },
+    { category: "kids", file: "kids/kids_ugaday_skazku.jpg", title: "Развивающий плакат Гуси-лебеди" },
+    
+
+    // УПАКОВКА (images/packaging/)
+    { category: "packaging", file: "packaging/etiketka_ledenec_morojenoe.jpg", title: "Дизайн упаковки (леденец-мороженое)" },
+    { category: "packaging", file: "packaging/plastyr.jpg", title: "Дизайн упаковки (пластырь)" },
+    { category: "packaging", file: "packaging/etiketka_krem.jpg", title: "Верстка этикетки (крем)" },
+    { category: "packaging", file: "packaging/etiketka_pudra.jpg", title: "Верстка этикетки (энзимная пудра)" },
+    { category: "packaging", file: "packaging/upakovka1.jpg", title: "Дизайн упаковки (корм для черепах)" },
+
+    // ПОЛИГРАФИЯ (images/polygraphy/)
+    { category: "polygraphy", file: "polygraphy/postcard_9may.jpg", title: "Открытка 9 Мая" },
+    { category: "polygraphy", file: "polygraphy/postcard_novy_god_1.jpg", title: "Новогодняя открытка 1" },
+    { category: "polygraphy", file: "polygraphy/postcard_novy_god_2.jpg", title: "Новогодняя открытка 2" },
+    { category: "polygraphy", file: "polygraphy/postcard_novy_god_3.jpg", title: "Новогодняя открытка 3" },
+    { category: "polygraphy", file: "polygraphy/postcard_novy_god_4.jpg", title: "Новогодняя открытка 4" },
+    { category: "polygraphy", file: "polygraphy/postcard_novy_god_5.jpg", title: "Новогодняя открытка 5" },
+    { category: "polygraphy", file: "polygraphy/postcard_novy_god_6.jpg", title: "Новогодняя открытка 6" },
+    { category: "polygraphy", file: "polygraphy/postcard_novy_god_7.jpg", title: "Новогодняя открытка 7" },
+
+    // ПРЕЗЕНТАЦИИ (images/presentations/)
+    { category: "presentations", file: "presentations/presentation_kp.jpg", title: "Коммерческое предложение" },
+
+    // СОЦСЕТИ (images/social/)
+    { category: "social", file: "social/cover1.jpg", title: "Оформление ВК" },
+    { category: "social", file: "social/cover2.jpg", title: "Оформление ВК" },
+    { category: "social", file: "social/cover3.jpg", title: "Оформление ВК" },
+    { category: "social", file: "social/cover4.jpg", title: "Оформление ВК" },
+    { category: "social", file: "social/cover5.jpg", title: "Оформление ВК" },
+    { category: "social", file: "social/cover6.jpg", title: "Оформление ВК" },
+    { category: "social", file: "social/cover7.jpg", title: "Оформление ВК" },
+    { category: "social", file: "social/cover8.jpg", title: "Оформление ВК" },
+    { category: "social", file: "social/cover9.jpg", title: "Оформление ВК" },
+    { category: "social", file: "social/post1.jpg", title: "Оформление поста ВК" }
+
+];

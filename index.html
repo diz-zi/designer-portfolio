@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио дизайнера | Ирина Землянская</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: #fff;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, .1)
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1.5rem;
+            font-weight: bold
+        }
+
+        .logo img {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #fff
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem
+        }
+
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            cursor: pointer;
+            transition: opacity .3s
+        }
+
+        .nav-links a:hover {
+            opacity: .8
+        }
+
+        /* Hero */
+        .hero {
+            margin-top: 70px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: #fff;
+            padding: 6rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden
+        }
+
+        .hero-drawing {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1
+        }
+
+        .hero-drawing svg {
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            left: 0
+        }
+
+        .draw-path {
+            fill: none;
+            stroke: rgba(255, 255, 255, .15);
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-dasharray: 1000;
+            stroke-dashoffset: 1000;
+            animation: drawLine 8s ease-in-out infinite
+        }
+
+        .draw-path:nth-child(1) {
+            animation-delay: 0s
+        }
+
+        .draw-path:nth-child(2) {
+            animation-delay: 2s
+        }
+
+        .draw-path:nth-child(3) {
+            animation-delay: 4s
+        }
+
+        .draw-path:nth-child(4) {
+            animation-delay: 6s
+        }
+
+        .draw-path:nth-child(5) {
+            animation-delay: 1s
+        }
+
+        .draw-path:nth-child(6) {
+            animation-delay: 3s
+        }
+
+        .draw-path:nth-child(7) {
+            animation-delay: 5s
+        }
+
+        .draw-path:nth-child(8) {
+            animation-delay: 7s
+        }
+
+        @keyframes drawLine {
+            0% {
+                stroke-dashoffset: 1000;
+                opacity: 0
+            }
+
+            10% {
+                opacity: 1
+            }
+
+            50% {
+                stroke-dashoffset: 0;
+                opacity: 1
+            }
+
+            90% {
+                opacity: 1
+            }
+
+            100% {
+                stroke-dashoffset: -1000;
+                opacity: 0
+            }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            animation: fadeInDown 1s
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            animation: fadeInUp 1s
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #fff;
+            color: #667eea;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform .3s, box-shadow .3s;
+            animation: fadeIn 1.5s
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, .2)
+        }
+
+        /* Sections */
+        section {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            color: #333
+        }
+
+        /* About */
+        .about {
+            background: #fff;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, .1);
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .about h3 {
+            font-size: 1.8rem;
+            color: #333;
+            margin-bottom: 1rem
+        }
+
+        .about p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            max-width: 100%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Gallery */
+        .filters {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 2rem
+        }
+
+        .filter-btn {
+            background: #fff;
+            border: 2px solid #667eea;
+            color: #667eea;
+            padding: 8px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all .3s;
+            font-weight: bold
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: #667eea;
+            color: #fff
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            background: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, .1);
+            cursor: pointer;
+            transition: transform .3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .gallery-item-title {
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 0.9em;
+            color: #555;
+            flex-grow: 1;
+        }
+
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, .9);
+        }
+
+        .modal-content {
+            position: relative;
+            margin: 5% auto;
+            max-width: 900px;
+            background: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .modal-image-container {
+            position: relative;
+            width: 100%;
+            height: 70vh;
+            background: #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-image-container img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            display: block;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            color: #fff;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 10;
+            text-shadow: 0 0 10px #000;
+        }
+
+        .modal-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, .8);
+            color: #333;
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10;
+            transition: background .3s;
+        }
+
+        .modal-nav:hover {
+            background: #fff;
+        }
+
+        .modal-nav.prev {
+            left: 20px;
+        }
+
+        .modal-nav.next {
+            right: 20px;
+        }
+
+        .modal-caption {
+            background: #fff;
+            padding: 15px;
+            text-align: center;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #333;
+        }
+
+        /* Converter */
+        .converter-modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, .8);
+            overflow-y: auto;
+            padding: 2rem;
+        }
+
+        .converter-box {
+            background: #fff;
+            border-radius: 20px;
+            padding: 2rem;
+            max-width: 600px;
+            margin: 0 auto;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, .3);
+        }
+
+        .converter-box h1 {
+            text-align: center;
+            color: #667eea;
+            margin-bottom: 1rem;
+            font-size: 2rem
+        }
+
+        .upload-area {
+            border: 3px dashed #667eea;
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            cursor: pointer;
+            background: #f8f9fa;
+            margin-bottom: 1rem
+        }
+
+        .upload-area:hover {
+            background: #e9ecef;
+            border-color: #764ba2;
+        }
+
+        #fileInput {
+            display: none
+        }
+
+        .convert-btn {
+            width: 100%;
+            padding: 1rem;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: #fff;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .preview-area {
+            margin-top: 1rem;
+            display: none
+        }
+
+        .preview-area.active {
+            display: block
+        }
+
+        .preview-image {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+
+        .setting-group {
+            margin-bottom: 1rem
+        }
+
+        .quality-slider {
+            width: 100%;
+            margin-top: 5px;
+        }
+
+        /* Pricing */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 1.5rem
+        }
+
+        .price-item {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, .1);
+            border-left: 4px solid #667eea
+        }
+
+        .price-item h3 {
+            color: #667eea;
+            margin-bottom: .5rem
+        }
+
+        .price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #333;
+            margin-top: 1rem
+        }
+
+        /* Footer */
+        footer {
+            background: #1a1a2e;
+            color: #fff;
+            text-align: center;
+            padding: 3rem 2rem;
+            margin-top: 4rem
+        }
+
+        .footer-cta {
+            margin: 2rem 0;
+            display: inline-block;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin: 2rem 0;
+            flex-wrap: wrap
+        }
+
+        .social-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            color: #fff;
+            font-size: 1.8rem;
+            text-decoration: none;
+            transition: all .4s;
+        }
+
+        .social-icon:hover {
+            transform: translateY(-5px) scale(1.1);
+        }
+
+        .social-icon.vk {
+            background: #4C75A3
+        }
+
+        .social-icon.email {
+            background: #fc3f1d
+        }
+
+        .social-icon.pinterest {
+            background: #E60023
+        }
+
+        /* Scroll to top */
+        #scrollTopBtn {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 30px;
+            z-index: 99;
+            border: none;
+            outline: none;
+            background-color: #667eea;
+            color: white;
+            cursor: pointer;
+            padding: 15px;
+            border-radius: 50%;
+            font-size: 18px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, .2);
+            transition: background-color .3s;
+        }
+
+        #scrollTopBtn:hover {
+            background-color: #764ba2
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0)
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0)
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0
+            }
+
+            to {
+                opacity: 1
+            }
+        }
+
+        @media(max-width:768px) {
+            .hero h1 {
+                font-size: 2rem
+            }
+
+            .nav-links {
+                gap: 1rem;
+                font-size: .9rem
+            }
+
+            h2 {
+                font-size: 2rem
+            }
+
+            .about {
+                padding: 2rem
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="images/avatar.jpg" alt="Аватар" onerror="this.style.display='none'">
+                <span>Дизайн Портфолио</span>
+            </div>
+            <ul class="nav-links">
+                <li><a onclick="scrollToSection('gallery')">Галерея</a></li>
+                <li><a onclick="scrollToSection('pricing')">Услуги</a></li>
+                <li><a onclick="openConverter()">Конвертер</a></li>
+                <li><a onclick="scrollToSection('contacts')">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-drawing">
+            <svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice">
+                <path class="draw-path" d="M 100 100 Q 200 50 300 150 T 500 200" />
+                <path class="draw-path" d="M 700 80 Q 800 120 900 100 T 1100 150" />
+                <path class="draw-path" d="M 150 300 Q 250 250 350 350 T 550 400" />
+                <path class="draw-path" d="M 650 350 Q 750 300 850 380 T 1050 420" />
+                <path class="draw-path" d="M 200 500 Q 300 450 400 520 T 600 550" />
+                <path class="draw-path" d="M 700 480 Q 800 520 900 490 T 1100 530" />
+                <path class="draw-path" d="M 50 200 C 150 150 250 250 350 200 S 550 300 650 250" />
+                <path class="draw-path" d="M 550 100 C 650 150 750 50 850 120 S 1050 80 1150 130" />
+            </svg>
+        </div>
+        <div class="hero-content">
+            <h1>Профессиональный дизайн для вашего бизнеса</h1>
+            <p>Инфографика, социальные сети, полиграфия, презентации</p>
+            <a href="https://vk.com/diziii" class="cta-button" target="_blank">Заказать дизайн</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <div class="about">
+            <h3>Привет! Меня зовут Ирина, я графический дизайнер.</h3>
+            <p>Добро пожаловать! Я создаю уникальный дизайн, который помогает бизнесу выделяться и привлекать клиентов.
+            </p>
+            <p>Работаю с инфографикой, дизайном для социальных сетей, полиграфией, презентациями и упаковкой товаров. В
+                данный момент вы видите сайт и онлайн-сервис, выполненные с помощью нейросетей.</p>
+            <p>Каждый проект — это индивидуальное решение, созданное с учётом ваших целей и потребностей.</p>
+            <p>Моя задача — сэкономить ваше время и создать качественный продукт, который будет работать на ваш успех.
+            </p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <h2>Галерея работ</h2>
+        <div class="filters" id="filters"></div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing">
+        <h2>Услуги и цены</h2>
+        <div class="pricing-grid">
+            <div class="price-item">
+                <h3>Инфографика для маркетплейсов</h3>
+                <p>Карточки товаров для Wildberries, Ozon, Яндекс.Маркет</p>
+                <div class="price">от 850 ₽/слайд</div>
+            </div>
+            <div class="price-item">
+                <h3>Оформление соцсетей</h3>
+                <p>Посты, сторис, обложки, шаблоны для соцсетей</p>
+                <div class="price">от 1 500 ₽</div>
+            </div>
+            <div class="price-item">
+                <h3>Полиграфия</h3>
+                <p>Визитки, буклеты, флаеры, плакаты, листовки, широкоформатная печать</p>
+                <div class="price">от 2 000 ₽</div>
+            </div>
+            <div class="price-item">
+                <h3>Упаковка</h3>
+                <p>Дизайн упаковки для товаров, этикетки, короба, тубусы</p>
+                <div class="price">от 4 000 ₽</div>
+            </div>
+            <div class="price-item">
+                <h3>Баннеры</h3>
+                <p>Рекламные баннеры для сайтов, соцсетей и маркетплейсов</p>
+                <div class="price">от 1 800 ₽</div>
+            </div>
+            <div class="price-item">
+                <h3>Презентации</h3>
+                <p>Профессиональные слайды для выступлений и коммерческих предложений</p>
+                <div class="price">от 1 500 ₽/слайд</div>
+            </div>
+            <div class="price-item">
+                <h3>Дизайн обложки книги</h3>
+                <p>Разработка обложек для книг, журналов и сборников</p>
+                <div class="price">от 2 000 ₽</div>
+            </div>
+            <div class="price-item">
+                <h3>Детский дизайн</h3>
+                <p>Раскраски, дидактические материалы, плакаты</p>
+                <div class="price">от 1 500 ₽</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts -->
+    <section id="contacts">
+        <h2>Контакты</h2>
+        <div
+            style="background:#fff; padding:3rem; border-radius:15px; text-align:center; box-shadow:0 5px 15px rgba(0,0,0,.1);">
+            <p>Готовы обсудить ваш проект? Свяжитесь со мной любым удобным способом!</p>
+            <div style="margin:2rem 0;">
+                <p><strong>ВКонтакте:</strong> <a href="https://vk.com/diziii" target="_blank">vk.com/diziii</a></p>
+                <p><strong>Написать на почту:</strong> <a href="https://mail.yandex.ru/?uid=80007840#/inbox"
+                        target="_blank">Яндекс Почта</a></p>
+                <p><strong>Портфолио:</strong> <a href="https://ru.pinterest.com/diziima/" target="_blank">Pinterest</a>
+                </p>
+            </div>
+            <a href="https://vk.com/diziii" class="cta-button" target="_blank">Заказать дизайн</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="social-icons">
+            <a href="https://vk.com/diziii" target="_blank" class="social-icon vk"><i class="fa-brands fa-vk"></i></a>
+            <a href="https://mail.yandex.ru/?uid=80007840#/inbox" target="_blank" class="social-icon email"><i
+                    class="fa-solid fa-envelope"></i></a>
+            <a href="https://ru.pinterest.com/diziima/" target="_blank" class="social-icon pinterest"><i
+                    class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+        <a href="https://vk.com/diziii" class="cta-button footer-cta" target="_blank">Заказать дизайн</a>
+        <p>&copy; 2026 Дизайн Портфолио | Ирина Землянская.</p>
+    </footer>
+
+    <!-- Scroll to top button -->
+    <button onclick="scrollToTop()" id="scrollTopBtn" title="Наверх"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!-- Modal -->
+    <div id="imageModal" class="modal">
+        <span class="close-modal">&times;</span>
+        <div class="modal-content">
+            <div class="modal-image-container" id="modalImageContainer">
+                <button class="modal-nav prev" onclick="prevBtn.click()">&#10094;</button>
+                <img id="modalImg" src="" alt="">
+                <button class="modal-nav next" onclick="nextBtn.click()">&#10095;</button>
+            </div>
+            <div class="modal-caption" id="modalCaption"></div>
+            <div style="text-align:center; padding-bottom: 15px;">
+                <a id="modalLink" href="#" target="_blank"
+                    style="display:none; background:#667eea; color:#fff; padding:10px 20px; border-radius:5px; text-decoration:none;">Открыть
+                    страницу</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Converter Modal -->
+    <div id="converterModal" class="converter-modal">
+        <div class="converter-box">
+            <span class="close-modal" style="color:#333; position:static; float:right; font-size:30px; cursor:pointer;"
+                onclick="closeConverter()">&times;</span>
+            <h1>🖼️ Конвертер Изображений</h1>
+            <p style="text-align:center; margin-bottom:1rem;">WebP, PNG, JPEG ↔ Любой формат. 100% приватно, работает
+                офлайн.</p>
+            <div class="upload-area" id="uploadArea" onclick="document.getElementById('fileInput').click()">
+                <div style="font-size:2rem; color:#667eea;"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+                <div>Перетащите изображение сюда или нажмите для выбора</div>
+            </div>
+            <input type="file" id="fileInput" accept="image/*">
+
+            <div class="setting-group">
+                <label class="setting-label">Целевой формат:</label>
+                <select id="formatSelect" style="width:100%; padding:10px; border-radius:5px; border:1px solid #ddd;">
+                    <option value="png">PNG (без потерь)</option>
+                    <option value="jpeg">JPEG (сжатие)</option>
+                    <option value="webp">WebP (современный)</option>
+                </select>
+            </div>
+
+            <div class="setting-group" id="qualityGroup">
+                <label class="setting-label">Качество: <span id="qualityValue">90%</span></label>
+                <input type="range" class="quality-slider" id="qualitySlider" min="10" max="100" value="90">
+            </div>
+
+            <button class="convert-btn" id="convertBtn" disabled>Конвертировать и Скачать</button>
+            <div class="preview-area" id="previewArea">
+                <img class="preview-image" id="previewImage" alt="Preview">
+            </div>
+        </div>
+    </div>
+
+    <script src="gallery.js"></script>
+    <script>
+        // --- ЛОГИКА ГАЛЕРЕИ И КАРУСЕЛИ ---
+        document.addEventListener('DOMContentLoaded', () => {
+            const grid = document.getElementById('gallery-grid');
+            const filtersContainer = document.getElementById('filters');
+            const modal = document.getElementById('imageModal');
+            const modalImg = document.getElementById('modalImg');
+            const modalCaption = document.getElementById('modalCaption');
+            const modalLink = document.getElementById('modalLink');
+            const closeBtn = document.querySelector('.close-modal');
+            const prevBtn = document.querySelector('.modal-nav.prev');
+            const nextBtn = document.querySelector('.modal-nav.next');
+
+            const catNames = {
+                'all': 'Все работы', 'books': 'Книги', 'kids': 'Детское', 'food': 'Фуд', 'infografika': 'Инфографика', 'polygraphy': 'Полиграфия', 'social': 'Соцсети', 'banners': 'Баннеры', 'packaging': 'Упаковка', 'presentations': 'Презентации'
+            };
+
+            let currentIndex = 0;
+            let currentItems = [];
+
+            const categories = ['all', ...new Set(galleryData.map(item => item.category))];
+
+            categories.forEach(cat => {
+                const btn = document.createElement('button');
+                btn.className = 'filter-btn' + (cat === 'all' ? ' active' : '');
+                btn.textContent = catNames[cat] || cat;
+                btn.onclick = () => {
+                    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    renderGallery(cat);
+                };
+                filtersContainer.appendChild(btn);
+            });
+
+            function renderGallery(category) {
+                grid.innerHTML = '';
+                currentItems = category === 'all' ? galleryData : galleryData.filter(i => i.category === category);
+
+                currentItems.forEach((item, index) => {
+                    const div = document.createElement('div');
+                    div.className = 'gallery-item';
+                    div.innerHTML = `
+                <img src="images/${item.file}" alt="${item.title}" loading="lazy">
+                <div class="gallery-item-title">${item.title}</div>
+            `;
+                    div.onclick = () => openModal(index);
+                    grid.appendChild(div);
+                });
+            }
+
+            function openModal(index) {
+                currentIndex = index;
+                updateModal();
+                modal.style.display = 'block';
+            }
+
+            function updateModal() {
+                const item = currentItems[currentIndex];
+
+                // Показываем превью
+                modalImg.src = `images/${item.file}`;
+                modalCaption.textContent = item.title;
+
+                // Если есть ссылка, показываем кнопку
+                if (item.link) {
+                    modalLink.href = item.link;
+                    modalLink.style.display = 'inline-block';
+                } else {
+                    modalLink.style.display = 'none';
+                }
+
+                if (currentItems.length <= 1) {
+                    prevBtn.style.display = 'none';
+                    nextBtn.style.display = 'none';
+                } else {
+                    prevBtn.style.display = 'flex';
+                    nextBtn.style.display = 'flex';
+                }
+            }
+
+            prevBtn.onclick = () => {
+                currentIndex = (currentIndex - 1 + currentItems.length) % currentItems.length;
+                updateModal();
+            };
+            nextBtn.onclick = () => {
+                currentIndex = (currentIndex + 1) % currentItems.length;
+                updateModal();
+            };
+
+            closeBtn.onclick = () => modal.style.display = 'none';
+            window.onclick = (e) => { if (e.target === modal) modal.style.display = 'none'; };
+
+            // Инициализация (по умолчанию открываем Книги)
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            const defaultBtn = Array.from(document.querySelectorAll('.filter-btn')).find(b => b.textContent === 'Книги');
+            if (defaultBtn) defaultBtn.classList.add('active');
+            renderGallery('books');
+        });
+
+        // --- ОСТАЛЬНЫЕ ФУНКЦИИ (конвертер, скролл, навигация) ---
+        function scrollToSection(id) { document.getElementById(id).scrollIntoView({ behavior: 'smooth' }); }
+
+        window.onscroll = function () {
+            const btn = document.getElementById("scrollTopBtn");
+            if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+                btn.style.display = "block";
+            } else {
+                btn.style.display = "none";
+            }
+        };
+        function scrollToTop() { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+
+        function openConverter() { document.getElementById('converterModal').style.display = 'block'; }
+        function closeConverter() { document.getElementById('converterModal').style.display = 'none'; }
+
+        const uploadArea = document.getElementById('uploadArea');
+        const fileInput = document.getElementById('fileInput');
+        const convertBtn = document.getElementById('convertBtn');
+        const previewImage = document.getElementById('previewImage');
+        const previewArea = document.getElementById('previewArea');
+        const qualitySlider = document.getElementById('qualitySlider');
+        const qualityValue = document.getElementById('qualityValue');
+        const qualityGroup = document.getElementById('qualityGroup');
+        const formatSelect = document.getElementById('formatSelect');
+        let currentImage = null;
+
+        formatSelect.addEventListener('change', (e) => {
+            qualityGroup.style.display = e.target.value === 'png' ? 'none' : 'block';
+        });
+        qualitySlider.addEventListener('input', (e) => {
+            qualityValue.textContent = e.target.value + '%';
+        });
+        fileInput.addEventListener('change', e => {
+            if (e.target.files.length > 0) {
+                const file = e.target.files[0];
+                if (!file.type.startsWith('image/')) { alert('Выберите изображение'); return; }
+                const reader = new FileReader();
+                reader.onload = event => {
+                    currentImage = new Image();
+                    currentImage.onload = () => {
+                        previewImage.src = event.target.result;
+                        previewArea.classList.add('active');
+                        convertBtn.disabled = false;
+                    };
+                    currentImage.src = event.target.result;
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+        convertBtn.addEventListener('click', () => {
+            if (!currentImage) return;
+            const fmt = formatSelect.value;
+            const q = parseInt(qualitySlider.value) / 100;
+            const canvas = document.createElement('canvas');
+            canvas.width = currentImage.width; canvas.height = currentImage.height;
+            canvas.getContext('2d').drawImage(currentImage, 0, 0);
+            const mime = fmt === 'jpeg' ? 'image/jpeg' : fmt === 'webp' ? 'image/webp' : 'image/png';
+            const ext = fmt === 'jpeg' ? 'jpg' : fmt;
+            canvas.toBlob(blob => {
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a'); a.href = url; a.download = `converted.${ext}`; a.click();
+                URL.revokeObjectURL(url);
+            }, mime, q);
+        });
+    </script>
+</body>
+
+</html>
