@@ -69,7 +69,6 @@ const galleryData = [
     { category: "social", file: "social/cover3.jpg", title: "Оформление ВК" },
     { category: "social", file: "social/cover4.jpg", title: "Оформление ВК" },
     { category: "social", file: "social/cover5.jpg", title: "Оформление ВК" },
-    { category: "social", file: "social/cover6.jpg", title: "Оформление ВК" },
     { category: "social", file: "social/cover7.jpg", title: "Оформление ВК" },
     { category: "social", file: "social/cover8.jpg", title: "Оформление ВК" },
     { category: "social", file: "social/cover9.jpg", title: "Оформление ВК" },
