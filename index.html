@@ -881,61 +881,74 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // 2. Открытие категории (лента с кнопками)
-        function openCategory(cat) {
+    function openCategory(cat) {
         currentItems = galleryData.filter(item => item.category === cat);
         currentIndex = 0;
 
-        // Настройка контейнера для нативного свайпа
+        // Внешний контейнер (не прокручивается)
         grid.style.display = 'flex';
         grid.style.alignItems = 'center';
         grid.style.gap = '20px';
         grid.style.padding = '20px 0';
         grid.style.position = 'relative';
-        grid.style.overflowX = 'auto'; // Разрешаем горизонтальный скролл
-        grid.style.scrollSnapType = 'x mandatory'; // Прилипание к карточкам
-        grid.style.scrollBehavior = 'smooth'; // Плавная прокрутка
+        grid.style.overflow = 'visible';
         grid.innerHTML = '';
 
-        // Кнопки навигации (для десктопа)
+        // Кнопка "Назад"
         const prevBtnCat = document.createElement('button');
         prevBtnCat.className = 'modal-nav prev';
         prevBtnCat.innerHTML = '&#10094;';
-        prevBtnCat.style.left = '10px';
+        prevBtnCat.style.left = '0';
         prevBtnCat.style.position = 'absolute';
         prevBtnCat.style.zIndex = '10';
         prevBtnCat.style.display = 'flex';
         prevBtnCat.onclick = () => scrollCategory(-1);
 
+        // Кнопка "Вперед"
         const nextBtnCat = document.createElement('button');
         nextBtnCat.className = 'modal-nav next';
         nextBtnCat.innerHTML = '&#10095;';
-        nextBtnCat.style.right = '10px';
+        nextBtnCat.style.right = '0';
         nextBtnCat.style.position = 'absolute';
         nextBtnCat.style.zIndex = '10';
         nextBtnCat.style.display = 'flex';
         nextBtnCat.onclick = () => scrollCategory(1);
 
-        // Создаем карточки
+        // Внутренний контейнер (прокручивается)
+        const track = document.createElement('div');
+        track.id = 'category-track';
+        track.style.display = 'flex';
+        track.style.gap = '20px';
+        track.style.overflowX = 'auto'; // Прокрутка
+        track.style.scrollSnapType = 'x mandatory'; // Прилипание
+        track.style.scrollBehavior = 'smooth';
+        track.style.scrollbarWidth = 'none'; // Скрываем полосу прокрутки (Firefox)
+        track.style.msOverflowStyle = 'none'; // Скрываем (IE/Edge)
+        track.style.padding = '0 50px'; // Отступы, чтобы кнопки не перекрывали карточки
+
+        // Скрываем полосу прокрутки в Chrome/Safari
+        const style = document.createElement('style');
+        style.innerHTML = `#category-track::-webkit-scrollbar { display: none; }`;
+        document.head.appendChild(style);
+
         currentItems.forEach((item, index) => {
             const div = document.createElement('div');
             div.className = 'gallery-item';
-            // На десктопе 3 карточки в ряд, на мобильном 1
-            div.style.minWidth = 'calc(33.33% - 14px)';
+            div.style.minWidth = 'calc(33.33% - 14px)'; // 3 карточки на десктопе
             div.style.flex = '0 0 auto';
-            div.style.scrollSnapAlign = 'start'; // Карточка прилипает к левому краю
+            div.style.scrollSnapAlign = 'start';
             div.innerHTML = `
                 <img src="images/${item.file}" alt="${item.title}" loading="lazy" style="height: 200px; object-fit: cover;">
                 <div class="gallery-item-title">${item.title}</div>
             `;
             div.onclick = () => openModal(index);
-            grid.appendChild(div);
+            track.appendChild(div);
         });
 
-        // Добавляем кнопки поверх ленты
         grid.appendChild(prevBtnCat);
+        grid.appendChild(track);
         grid.appendChild(nextBtnCat);
 
-        // Подсвечиваем кнопку категории
         document.querySelectorAll('.filter-btn').forEach(b => {
             b.classList.remove('active');
             if (b.textContent === (catNames[cat] || cat)) b.classList.add('active');
@@ -943,12 +956,13 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function scrollCategory(direction) {
-        const firstCard = grid.querySelector('.gallery-item');
+        const track = document.getElementById('category-track');
+        if (!track) return;
+        const firstCard = track.querySelector('.gallery-item');
         if (!firstCard) return;
-        const cardWidth = firstCard.offsetWidth + 20; // Ширина + отступ
-        grid.scrollBy({ left: direction * cardWidth, behavior: 'smooth' });
+        const cardWidth = firstCard.offsetWidth + 20;
+        track.scrollBy({ left: direction * cardWidth, behavior: 'smooth' });
     }
-
     // 3. Кнопки-фильтры
     const allCats = ['all', ...categories];
     allCats.forEach(cat => {
