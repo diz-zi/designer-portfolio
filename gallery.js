@@ -37,6 +37,11 @@ const galleryData = [
     { category: "food", file: "food/food_sous_chesnochny.jpg", title: "Фуд-инфографика (Чесночный соус)" },
     { category: "food", file: "food/food_sous_ostry.jpg", title: "Фуд-инфографика (Острый соус)" },
     { category: "food", file: "food/food_sous_syrny.jpg", title: "Фуд-инфографика (Сырный соус)" },
+    { category: "food", file: "food/kokteyl_novogodny.jpg", title: "Новогодний коктейль (шампанское)" },
+    { category: "food", file: "food/kokteyl_zimny.jpg", title: "Коктейль Зимний (сидр)" },
+    { category: "food", file: "food/kokteyl_svejest.jpg", title: "Коктейль Свежесть (тоник)" },
+    { category: "food", file: "food/kokteyl_letny.jpg", title: "Коктейль Летний (игристое)" },
+    { category: "food", file: "food/salat_d_kapriz.jpg", title: "Салат «Дамский каприз»" },
 
     // ДЕТСКОЕ (images/kids/)
     { category: "kids", file: "kids/kids_konik_gorbunok.jpg", title: " Развивающий плакат Конёк-Горбунок" },
