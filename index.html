@@ -856,18 +856,16 @@ document.addEventListener('DOMContentLoaded', () => {
     let currentItems = [];
     let currentIndex = 0;
 
-    // 1. Получаем список категорий (кроме 'all')
     const categories = [...new Set(galleryData.map(item => item.category))].filter(c => c !== 'all');
 
-    // 2. Рисуем обзор категорий при загрузке
+    // 1. Обзор категорий
     function renderCategoriesOverview() {
         grid.innerHTML = '';
-        grid.style.display = 'grid'; // Сетка
+        grid.style.display = 'grid';
         grid.style.gridTemplateColumns = 'repeat(auto-fill, minmax(250px, 1fr))';
         grid.style.gap = '20px';
 
         categories.forEach(cat => {
-            // Берем первую картинку из категории для превью
             const firstItem = galleryData.find(item => item.category === cat);
             if (!firstItem) return;
 
@@ -882,21 +880,19 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 3. Открываем категорию (горизонтальная лента)
-     function openCategory(cat) {
+    // 2. Открытие категории (лента с кнопками)
+    function openCategory(cat) {
         currentItems = galleryData.filter(item => item.category === cat);
         currentIndex = 0;
 
-        // Меняем стиль сетки на горизонтальную ленту с кнопками
         grid.style.display = 'flex';
         grid.style.alignItems = 'center';
         grid.style.gap = '20px';
         grid.style.padding = '20px 0';
         grid.style.position = 'relative';
-        grid.style.overflow = 'hidden'; // Скрываем то, что не влезает
+        grid.style.overflow = 'hidden';
         grid.innerHTML = '';
 
-        // Создаем кнопки навигации
         const prevBtnCat = document.createElement('button');
         prevBtnCat.className = 'modal-nav prev';
         prevBtnCat.innerHTML = '&#10094;';
@@ -911,7 +907,6 @@ document.addEventListener('DOMContentLoaded', () => {
         nextBtnCat.style.display = 'flex';
         nextBtnCat.onclick = () => scrollCategory(1);
 
-        // Контейнер для карточек (чтобы они листались)
         const track = document.createElement('div');
         track.id = 'category-track';
         track.style.display = 'flex';
@@ -921,7 +916,7 @@ document.addEventListener('DOMContentLoaded', () => {
         currentItems.forEach((item, index) => {
             const div = document.createElement('div');
             div.className = 'gallery-item';
-            div.style.minWidth = 'calc(33.33% - 14px)'; // Три работы в ряд на десктопе
+            div.style.minWidth = 'calc(33.33% - 14px)';
             div.style.flex = '0 0 auto';
             div.innerHTML = `
                 <img src="images/${item.file}" alt="${item.title}" loading="lazy" style="height: 200px; object-fit: cover;">
@@ -931,38 +926,47 @@ document.addEventListener('DOMContentLoaded', () => {
             track.appendChild(div);
         });
 
-        // Добавляем на страницу
         grid.appendChild(prevBtnCat);
         grid.appendChild(track);
         grid.appendChild(nextBtnCat);
 
-        // Подсвечиваем кнопку категории
         document.querySelectorAll('.filter-btn').forEach(b => {
             b.classList.remove('active');
             if (b.textContent === (catNames[cat] || cat)) b.classList.add('active');
         });
     }
 
-    // Функция перелистывания ленты
     function scrollCategory(direction) {
         const track = document.getElementById('category-track');
         if (!track) return;
-        
-        const itemWidth = track.children[0].offsetWidth + 20; // Ширина карточки + отступ
-        const maxScroll = (currentItems.length - 3) * itemWidth; // Максимальный сдвиг (3 видимых)
-        
+        const itemWidth = track.children[0].offsetWidth + 20;
+        const maxScroll = (currentItems.length - 3) * itemWidth;
         let newLeft = (currentIndex + direction) * itemWidth;
         if (newLeft < 0) newLeft = 0;
         if (newLeft > maxScroll) newLeft = maxScroll;
-
         currentIndex = Math.floor(newLeft / itemWidth);
         track.style.transform = `translateX(-${newLeft}px)`;
     }
-    };
+
+    // 3. Кнопки-фильтры
+    const allCats = ['all', ...categories];
+    allCats.forEach(cat => {
+        const btn = document.createElement('button');
+        btn.className = 'filter-btn' + (cat === 'all' ? ' active' : '');
+        btn.textContent = catNames[cat] || cat;
+        btn.onclick = () => {
+            if (cat === 'all') {
+                renderCategoriesOverview();
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+            } else {
+                openCategory(cat);
+            }
+        };
         filtersContainer.appendChild(btn);
     });
 
-    // 5. Модальное окно (как было)
+    // 4. Модальное окно
     function openModal(index) {
         currentIndex = index;
         updateModal();
@@ -1015,7 +1019,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     };
 
-    // Инициализация: Обзор категорий
+    // Инициализация
     renderCategoriesOverview();
 });
         // --- ОСТАЛЬНЫЕ ФУНКЦИИ (конвертер, скролл, навигация) ---
