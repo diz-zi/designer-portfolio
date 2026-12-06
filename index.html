@@ -989,30 +989,34 @@ document.addEventListener('DOMContentLoaded', () => {
         modal.style.display = 'block';
     }
 
-      function updateModal() {
+         function updateModal() {
         const item = currentItems[currentIndex];
+        
+        // Сбрасываем все
         modalImg.style.display = 'none';
         modalVideo.style.display = 'none';
         modalVideo.src = '';
 
-        // Если это раскраска или упаковка — открываем страницу в iframe
+        // 1. Если это раскраска или упаковка (есть link)
         if (item.link) {
             modalVideo.src = item.link;
             modalVideo.style.display = 'block';
-            modalImg.style.display = 'none';
             modalCaption.innerHTML = item.title + '<br><small style="color: #666; font-weight: normal;">👆 Листайте страницы, чтобы увидеть все развороты</small>';
-        } else if (item.video) {
-            // Если это видео ВК — показываем видео
+        } 
+        // 2. Если это видео (есть video)
+        else if (item.video) {
             modalVideo.src = item.video;
             modalVideo.style.display = 'block';
-            modalImg.style.display = 'none';
-        } else {
-            // Если это обычная картинка
+            modalCaption.textContent = item.title;
+        } 
+        // 3. Если это обычная картинка
+        else {
             modalImg.src = `images/${item.file}`;
             modalImg.style.display = 'block';
-            modalVideo.style.display = 'none';
+            modalCaption.textContent = item.title;
         }
 
+        // Показываем/скрываем кнопки листания
         if (currentItems.length <= 1) {
             prevBtn.style.display = 'none';
             nextBtn.style.display = 'none';
