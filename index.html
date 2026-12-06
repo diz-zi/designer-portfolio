@@ -953,6 +953,7 @@ document.addEventListener('DOMContentLoaded', () => {
             b.classList.remove('active');
             if (b.textContent === (catNames[cat] || cat)) b.classList.add('active');
         });
+        document.getElementById('gallery').scrollIntoView({ behavior: 'smooth' });
     }
 
     function scrollCategory(direction) {
