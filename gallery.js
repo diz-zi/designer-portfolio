@@ -27,21 +27,22 @@ const galleryData = [
     { category: "infografika", file: "infografika/infografika_pylesos.jpg", title: "Инфографика (пылесос)" }, 
 
     // ФУД (images/food/)
-    { category: "food", file: "food/food_banner_shaurmy.jpg", title: "Шаурма (баннер)" },
-    { category: "food", file: "food/food_banner_shaurmy_2.jpg", title: "Шаурма (баннер) 2" },
-    { category: "food", file: "food/food_banner_shaurmy_3.jpg", title: "Шаурма (баннер) 3" },
-    { category: "food", file: "food/food_brending.jpg", title: "Брендинг (фуд)" },
-    { category: "food", file: "food/food_recept_shaurmy.jpg", title: "Фуд-инфографика (Шаурма с курицей)" },
-    { category: "food", file: "food/food_recept_shaurmy2.jpg", title: "Фуд-инфографика (Шаурма с шашлыком из говядины)" },
-    { category: "food", file: "food/food_sous_barbekyu.jpg", title: "Фуд-инфографика (Соус Барбекю)" },
-    { category: "food", file: "food/food_sous_chesnochny.jpg", title: "Фуд-инфографика (Чесночный соус)" },
-    { category: "food", file: "food/food_sous_ostry.jpg", title: "Фуд-инфографика (Острый соус)" },
-    { category: "food", file: "food/food_sous_syrny.jpg", title: "Фуд-инфографика (Сырный соус)" },
     { category: "food", file: "food/kokteyl_novogodny.jpg", title: "Коктейль Новогодний (шампанское)" },
     { category: "food", file: "food/kokteyl_zimny.jpg", title: "Коктейль Зимний (сидр)" },
     { category: "food", file: "food/kokteyl_svejest.jpg", title: "Коктейль Свежесть (тоник)" },
     { category: "food", file: "food/kokteyl_letny.jpg", title: "Коктейль Летний (игристое)" },
     { category: "food", file: "food/salat_d_kapriz.jpg", title: "Салат «Дамский каприз»" },
+    { category: "food", file: "food/food_sous_barbekyu.jpg", title: "Фуд-инфографика (Соус Барбекю)" },
+    { category: "food", file: "food/food_sous_chesnochny.jpg", title: "Фуд-инфографика (Чесночный соус)" },
+    { category: "food", file: "food/food_sous_ostry.jpg", title: "Фуд-инфографика (Острый соус)" },
+    { category: "food", file: "food/food_sous_syrny.jpg", title: "Фуд-инфографика (Сырный соус)" },
+    { category: "food", file: "food/food_recept_shaurmy.jpg", title: "Фуд-инфографика (Шаурма с курицей)" },
+    { category: "food", file: "food/food_recept_shaurmy2.jpg", title: "Фуд-инфографика (Шаурма с шашлыком из говядины)" },
+    { category: "food", file: "food/food_banner_shaurmy.jpg", title: "Шаурма (баннер)" },
+    { category: "food", file: "food/food_banner_shaurmy_2.jpg", title: "Шаурма (баннер) 2" },
+    { category: "food", file: "food/food_banner_shaurmy_3.jpg", title: "Шаурма (баннер) 3" },
+    { category: "food", file: "food/food_brending.jpg", title: "Брендинг (фуд)" },
+    
 
     // ДЕТСКОЕ (images/kids/)
     { category: "kids", file: "kids/kids_konik_gorbunok.jpg", title: " Развивающий плакат Конёк-Горбунок" },
@@ -57,7 +58,6 @@ const galleryData = [
     { category: "packaging", file: "packaging/upakovka1.jpg", title: "Дизайн упаковки (корм для черепах)" },
 
     // ПОЛИГРАФИЯ (images/polygraphy/)
-    { category: "polygraphy", file: "polygraphy/postcard_9may.jpg", title: "Открытка 9 Мая" },
     { category: "polygraphy", file: "polygraphy/postcard_novy_god_1.jpg", title: "Новогодняя открытка 1" },
     { category: "polygraphy", file: "polygraphy/postcard_novy_god_2.jpg", title: "Новогодняя открытка 2" },
     { category: "polygraphy", file: "polygraphy/postcard_novy_god_3.jpg", title: "Новогодняя открытка 3" },
@@ -65,6 +65,7 @@ const galleryData = [
     { category: "polygraphy", file: "polygraphy/postcard_novy_god_5.jpg", title: "Новогодняя открытка 5" },
     { category: "polygraphy", file: "polygraphy/postcard_novy_god_6.jpg", title: "Новогодняя открытка 6" },
     { category: "polygraphy", file: "polygraphy/postcard_novy_god_7.jpg", title: "Новогодняя открытка 7" },
+    { category: "polygraphy", file: "polygraphy/postcard_9may.jpg", title: "Открытка 9 Мая" },
 
     // ПРЕЗЕНТАЦИИ (images/presentations/)
     { category: "presentations", file: "presentations/presentation_kp.jpg", title: "Коммерческое предложение" },
