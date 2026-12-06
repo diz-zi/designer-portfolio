@@ -40,7 +40,7 @@ const galleryData = [
 
     // ДЕТСКОЕ (images/kids/)
     { category: "kids", file: "kids/kids_konik_gorbunok.jpg", title: " Развивающий плакат Конёк-Горбунок" },
-    { category: "kids", file: "kids/kids_rasrkaska_preview.jpg", title: "Раскраска «Дождик в лесу»", link: "pages/raskraska.html" },
+    { category: "kids", file: "kids/kids_rasrkaska_preview.jpg", title: "Раскраска «Дождик в лесу»", link: "https://diz-zi.github.io/designer-portfolio/pages/raskraska.html" },
     { category: "kids", file: "kids/kids_ugaday_skazku.jpg", title: "Развивающий плакат Гуси-лебеди" },
     
 
