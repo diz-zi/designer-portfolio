@@ -835,82 +835,125 @@
 
     <script src="gallery.js"></script>
     <script>
-        // --- ЛОГИКА ГАЛЕРЕИ И КАРУСЕЛИ ---
-        document.addEventListener('DOMContentLoaded', () => {
-            const grid = document.getElementById('gallery-grid');
-            const filtersContainer = document.getElementById('filters');
-            const modal = document.getElementById('imageModal');
-            const modalImg = document.getElementById('modalImg');
-            const modalCaption = document.getElementById('modalCaption');
-            const modalLink = document.getElementById('modalLink');
-            const closeBtn = document.querySelector('.close-modal');
-            const prevBtn = document.querySelector('.modal-nav.prev');
-            const nextBtn = document.querySelector('.modal-nav.next');
+  // --- ЛОГИКА ГАЛЕРЕИ И КАРУСЕЛИ ---
+document.addEventListener('DOMContentLoaded', () => {
+    const grid = document.getElementById('gallery-grid');
+    const filtersContainer = document.getElementById('filters');
+    const modal = document.getElementById('imageModal');
+    const modalImg = document.getElementById('modalImg');
+    const modalVideo = document.getElementById('modalVideo');
+    const modalCaption = document.getElementById('modalCaption');
+    const closeBtn = document.querySelector('.close-modal');
+    const prevBtn = document.querySelector('.modal-nav.prev');
+    const nextBtn = document.querySelector('.modal-nav.next');
 
-            const catNames = {
-                'all': 'Все работы', 'books': 'Книги', 'kids': 'Детское', 'food': 'Фуд', 'infografika': 'Инфографика', 'polygraphy': 'Полиграфия', 'social': 'Соцсети', 'banners': 'Баннеры', 'packaging': 'Упаковка', 'presentations': 'Презентации'
-            };
+    const catNames = {
+        'all': 'Все работы', 'books': 'Книги', 'kids': 'Детское', 'food': 'Фуд',
+        'infografika': 'Инфографика', 'polygraphy': 'Полиграфия', 'social': 'Соцсети',
+        'banners': 'Баннеры', 'packaging': 'Упаковка', 'presentations': 'Презентации'
+    };
 
-            let currentIndex = 0;
-            let currentItems = [];
+    let currentItems = [];
+    let currentIndex = 0;
 
-            const categories = ['all', ...new Set(galleryData.map(item => item.category))];
+    // 1. Получаем список категорий (кроме 'all')
+    const categories = [...new Set(galleryData.map(item => item.category))].filter(c => c !== 'all');
 
-            categories.forEach(cat => {
-                const btn = document.createElement('button');
-                btn.className = 'filter-btn' + (cat === 'all' ? ' active' : '');
-                btn.textContent = catNames[cat] || cat;
-                btn.onclick = () => {
-                    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-                    btn.classList.add('active');
-                    renderGallery(cat);
-                };
-                filtersContainer.appendChild(btn);
-            });
+    // 2. Рисуем обзор категорий при загрузке
+    function renderCategoriesOverview() {
+        grid.innerHTML = '';
+        grid.style.display = 'grid'; // Сетка
+        grid.style.gridTemplateColumns = 'repeat(auto-fill, minmax(250px, 1fr))';
+        grid.style.gap = '20px';
 
-            function renderGallery(category) {
-                grid.innerHTML = '';
-                currentItems = category === 'all' ? galleryData : galleryData.filter(i => i.category === category);
+        categories.forEach(cat => {
+            // Берем первую картинку из категории для превью
+            const firstItem = galleryData.find(item => item.category === cat);
+            if (!firstItem) return;
 
-                currentItems.forEach((item, index) => {
-                    const div = document.createElement('div');
-                    div.className = 'gallery-item';
-                    div.innerHTML = `
-                <img src="images/${item.file}" alt="${item.title}" loading="lazy">
+            const div = document.createElement('div');
+            div.className = 'gallery-item';
+            div.innerHTML = `
+                <img src="images/${firstItem.file}" alt="${catNames[cat] || cat}" loading="lazy" style="height: 200px; object-fit: cover;">
+                <div class="gallery-item-title" style="font-size: 1.1rem; padding: 15px;">${catNames[cat] || cat}</div>
+            `;
+            div.onclick = () => openCategory(cat);
+            grid.appendChild(div);
+        });
+    }
+
+    // 3. Открываем категорию (горизонтальная лента)
+    function openCategory(cat) {
+        currentItems = galleryData.filter(item => item.category === cat);
+        currentIndex = 0;
+        
+        // Меняем стиль сетки на горизонтальную ленту
+        grid.style.display = 'flex';
+        grid.style.overflowX = 'auto';
+        grid.style.gap = '15px';
+        grid.style.paddingBottom = '20px';
+        grid.innerHTML = '';
+
+        currentItems.forEach((item, index) => {
+            const div = document.createElement('div');
+            div.className = 'gallery-item';
+            div.style.minWidth = '280px'; // Фиксированная ширина для ленты
+            div.style.flex = '0 0 auto';
+            div.innerHTML = `
+                <img src="images/${item.file}" alt="${item.title}" loading="lazy" style="height: 200px; object-fit: cover;">
                 <div class="gallery-item-title">${item.title}</div>
             `;
-                    div.onclick = () => openModal(index);
-                    grid.appendChild(div);
-                });
-            }
+            div.onclick = () => openModal(index);
+            grid.appendChild(div);
+        });
 
-            function openModal(index) {
-                currentIndex = index;
-                updateModal();
-                modal.style.display = 'block';
-            }
+        // Подсвечиваем кнопку категории
+        document.querySelectorAll('.filter-btn').forEach(b => {
+            b.classList.remove('active');
+            if (b.textContent === (catNames[cat] || cat)) b.classList.add('active');
+        });
+    }
 
-                function updateModal() {
+    // 4. Кнопки-фильтры (сверху)
+    const allCats = ['all', ...categories];
+    allCats.forEach(cat => {
+        const btn = document.createElement('button');
+        btn.className = 'filter-btn' + (cat === 'all' ? ' active' : '');
+        btn.textContent = catNames[cat] || cat;
+        btn.onclick = () => {
+            if (cat === 'all') {
+                renderCategoriesOverview();
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+            } else {
+                openCategory(cat);
+            }
+        };
+        filtersContainer.appendChild(btn);
+    });
+
+    // 5. Модальное окно (как было)
+    function openModal(index) {
+        currentIndex = index;
+        updateModal();
+        modal.style.display = 'block';
+    }
+
+    function updateModal() {
         const item = currentItems[currentIndex];
-        const modalVideo = document.getElementById('modalVideo');
-        
-        // Сбрасываем все
         modalImg.style.display = 'none';
         modalVideo.style.display = 'none';
         modalVideo.src = '';
 
         if (item.video) {
-            // Если это видео — показываем iframe
             modalVideo.src = item.video;
             modalVideo.style.display = 'block';
         } else {
-            // Если картинка — показываем img
             modalImg.src = `images/${item.file}`;
             modalImg.style.display = 'block';
         }
-        
         modalCaption.textContent = item.title;
-        
+
         if (currentItems.length <= 1) {
             prevBtn.style.display = 'none';
             nextBtn.style.display = 'none';
@@ -920,32 +963,31 @@
         }
     }
 
-               prevBtn.onclick = () => {
-        const modalVideo = document.getElementById('modalVideo');
-        if (modalVideo) modalVideo.src = ''; // Останавливаем видео
+    prevBtn.onclick = () => {
+        if (modalVideo) modalVideo.src = '';
         currentIndex = (currentIndex - 1 + currentItems.length) % currentItems.length;
         updateModal();
     };
     nextBtn.onclick = () => {
-        const modalVideo = document.getElementById('modalVideo');
-        if (modalVideo) modalVideo.src = ''; // Останавливаем видео
+        if (modalVideo) modalVideo.src = '';
         currentIndex = (currentIndex + 1) % currentItems.length;
         updateModal();
     };
 
-                closeBtn.onclick = () => {
+    closeBtn.onclick = () => {
         modal.style.display = 'none';
-        const modalVideo = document.getElementById('modalVideo');
-        if (modalVideo) modalVideo.src = ''; // Останавливаем видео при закрытии
+        if (modalVideo) modalVideo.src = '';
+    };
+    window.onclick = (e) => {
+        if (e.target === modal) {
+            modal.style.display = 'none';
+            if (modalVideo) modalVideo.src = '';
+        }
     };
 
-            // Инициализация (по умолчанию открываем Книги)
-            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-            const defaultBtn = Array.from(document.querySelectorAll('.filter-btn')).find(b => b.textContent === 'Книги');
-            if (defaultBtn) defaultBtn.classList.add('active');
-            renderGallery('books');
-        });
-
+    // Инициализация: Обзор категорий
+    renderCategoriesOverview();
+});
         // --- ОСТАЛЬНЫЕ ФУНКЦИИ (конвертер, скролл, навигация) ---
         function scrollToSection(id) { document.getElementById(id).scrollIntoView({ behavior: 'smooth' }); }
 
