@@ -997,9 +997,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
         if (item.link) {
     // Если это раскраска или упаковка — открываем страницу в iframe
+    if (item.link) {
     modalVideo.src = item.link;
     modalVideo.style.display = 'block';
     modalImg.style.display = 'none';
+    modalCaption.innerHTML = item.title + '<br><small style="color: #666; font-weight: normal;">👆 Листайте страницы, чтобы увидеть все развороты</small>';
+}
 } else if (item.video) {
     // Если это видео ВК — показываем видео
     modalVideo.src = item.video;
