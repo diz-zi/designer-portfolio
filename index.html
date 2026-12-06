@@ -989,30 +989,29 @@ document.addEventListener('DOMContentLoaded', () => {
         modal.style.display = 'block';
     }
 
-    function updateModal() {
+      function updateModal() {
         const item = currentItems[currentIndex];
         modalImg.style.display = 'none';
         modalVideo.style.display = 'none';
         modalVideo.src = '';
 
         // Если это раскраска или упаковка — открываем страницу в iframe
-  if (item.link) {
-    modalVideo.src = item.link;
-    modalVideo.style.display = 'block';
-    modalImg.style.display = 'none';
-    modalCaption.innerHTML = item.title + '<br><small style="color: #666; font-weight: normal;">👆 Листайте страницы, чтобы увидеть все развороты</small>';
-}
-} else if (item.video) {
-    // Если это видео ВК — показываем видео
-    modalVideo.src = item.video;
-    modalVideo.style.display = 'block';
-    modalImg.style.display = 'none';
-} else {
-    // Если это обычная картинка
-    modalImg.src = `images/${item.file}`;
-    modalImg.style.display = 'block';
-    modalVideo.style.display = 'none';
-}
+        if (item.link) {
+            modalVideo.src = item.link;
+            modalVideo.style.display = 'block';
+            modalImg.style.display = 'none';
+            modalCaption.innerHTML = item.title + '<br><small style="color: #666; font-weight: normal;">👆 Листайте страницы, чтобы увидеть все развороты</small>';
+        } else if (item.video) {
+            // Если это видео ВК — показываем видео
+            modalVideo.src = item.video;
+            modalVideo.style.display = 'block';
+            modalImg.style.display = 'none';
+        } else {
+            // Если это обычная картинка
+            modalImg.src = `images/${item.file}`;
+            modalImg.style.display = 'block';
+            modalVideo.style.display = 'none';
+        }
         modalCaption.textContent = item.title;
 
         if (currentItems.length <= 1) {
