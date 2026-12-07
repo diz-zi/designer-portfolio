@@ -46,12 +46,13 @@ const galleryData = [
 
     // ДЕТСКОЕ (images/kids/)
     { category: "kids", file: "kids/kids_konik_gorbunok.jpg", title: " Развивающий плакат Конёк-Горбунок" },
-    { category: "kids", file: "kids/kids_rasrkaska_preview.jpg", title: "Раскраска «Дождик в лесу»", link: "https://diz-zi.github.io/designer-portfolio/pages/raskraska.html" },
+    { category: "kids", file: "kids/kids_rasrkaska_preview.jpg", title: "Раскраска «Дождик в лесу» (интерактивный просмотр)", link: "https://diz-zi.github.io/designer-portfolio/pages/raskraska.html" },
     { category: "kids", file: "kids/kids_ugaday_skazku.jpg", title: "Развивающий плакат Гуси-лебеди" },
     
 
     // УПАКОВКА (images/packaging/)
     { category: "packaging", file: "packaging/etiketka_ledenec_morojenoe.jpg", title: "Дизайн упаковки «Леденец-мороженое" },
+   { category: "packaging", file: "packaging/upakovka_podarkov_k_n_godu.jpg", title: "Дизайн упаковки новогодних подарков (интерактивный просмотр)", link: "https://diz-zi.github.io/designer-portfolio/pages/Novy_god_upakovka_podarkov.html" },
     { category: "packaging", file: "packaging/plastyr.jpg", title: "Дизайн упаковки «Пластырь для коленей»" },
     { category: "packaging", file: "packaging/etiketka_krem.jpg", title: "Верстка этикетки «Увлажняющий крем»" },
     { category: "packaging", file: "packaging/etiketka_pudra.jpg", title: "Верстка этикетки «Энзимная пудра»" },
