@@ -883,7 +883,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const div = document.createElement('div');
             div.className = 'gallery-item';
             div.innerHTML = `
-                <img src="images/${firstItem.file}" alt="${catNames[cat] || cat}" loading="lazy" style="height: 200px; object-fit: cover;">
+                <img src="images/${firstItem.file}" alt="${catNames[cat] || cat}" loading="lazy">
                 <div class="gallery-item-title" style="font-size: 1.1rem; padding: 15px;">${catNames[cat] || cat}</div>
             `;
             div.onclick = () => openCategory(cat);
@@ -949,7 +949,7 @@ document.addEventListener('DOMContentLoaded', () => {
             div.style.flex = '0 0 auto';
             div.style.scrollSnapAlign = 'start';
             div.innerHTML = `
-                <img src="images/${item.file}" alt="${item.title}" loading="lazy" style="height: 200px; object-fit: cover;">
+                <img src="images/${item.file}" alt="${item.title}" loading="lazy">
                 <div class="gallery-item-title">${item.title}</div>
             `;
             div.onclick = () => openModal(index);
