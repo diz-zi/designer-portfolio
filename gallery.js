@@ -19,25 +19,25 @@ const galleryData = [
     { category: "banners", file: "banners/banner_02.jpg", title: "Баннер к Дню защиты детей" },
 
     // ИНФОГРАФИКА (images/infografika/)
-    { category: "infografika", file: "infografika/infografika_jensky_kostym1.jpg", title: "Инфографика (женский костюм)" },
-    { category: "infografika", file: "infografika/infografika_jensky_kostym2.jpg", title: "Инфографика (женский костюм) 2" },
-    { category: "infografika", file: "infografika/infografika_kompressor.jpg", title: "Инфографика (компрессор)" },
-    { category: "infografika", file: "infografika/kartochki_futbolki.jpg", title: "Визуализация товара" },
-   { category: "infografika", file: "infografika/kartochka_futbolki2.jpg", title: "Анимация (набор футболок)", video: "https://vk.ru/video_ext.php?oid=583102287&id=456239083&hash=7230c8dfdf953d92ff&loop=1" },
-    { category: "infografika", file: "infografika/infografika_pylesos.jpg", title: "Инфографика (пылесос)" }, 
+    { category: "infografika", file: "infografika/infografika_jensky_kostym1.jpg", title: "Инфографика - Женский костюм" },
+    { category: "infografika", file: "infografika/infografika_jensky_kostym2.jpg", title: "A-B тесты Женский костюм" },
+    { category: "infografika", file: "infografika/infografika_kompressor.jpg", title: "Инфографика - Компрессор" },
+    { category: "infografika", file: "infografika/kartochki_futbolki.jpg", title: "Визуализация товара на модели" },
+    { category: "infografika", file: "infografika/kartochka_futbolki2.jpg", title: "Анимация - Набор футболок", video: "https://vk.ru/video_ext.php?oid=583102287&id=456239083&hash=7230c8dfdf953d92ff&loop=1" },
+    { category: "infografika", file: "infografika/infografika_pylesos.jpg", title: "Инфографика - Пылесос" }, 
 
     // ФУД (images/food/)
-    { category: "food", file: "food/kokteyl_novogodny.jpg", title: "Коктейль Новогодний (шампанское)" },
-    { category: "food", file: "food/kokteyl_zimny.jpg", title: "Коктейль Зимний (сидр)" },
-    { category: "food", file: "food/kokteyl_svejest.jpg", title: "Коктейль Свежесть (тоник)" },
-    { category: "food", file: "food/kokteyl_letny.jpg", title: "Коктейль Летний (игристое)" },
+    { category: "food", file: "food/kokteyl_novogodny.jpg", title: "Коктейль Новогодний - Шампанское" },
+    { category: "food", file: "food/kokteyl_zimny.jpg", title: "Коктейль Зимний - Сидр" },
+    { category: "food", file: "food/kokteyl_svejest.jpg", title: "Коктейль Свежесть - Тоник" },
+    { category: "food", file: "food/kokteyl_letny.jpg", title: "Коктейль Летний - Игристое" },
     { category: "food", file: "food/salat_d_kapriz.jpg", title: "Салат «Дамский каприз»" },
-    { category: "food", file: "food/food_sous_barbekyu.jpg", title: "Фуд-инфографика (Соус Барбекю)" },
-    { category: "food", file: "food/food_sous_chesnochny.jpg", title: "Фуд-инфографика (Чесночный соус)" },
-    { category: "food", file: "food/food_sous_ostry.jpg", title: "Фуд-инфографика (Острый соус)" },
-    { category: "food", file: "food/food_sous_syrny.jpg", title: "Фуд-инфографика (Сырный соус)" },
-    { category: "food", file: "food/food_recept_shaurmy.jpg", title: "Фуд-инфографика (Шаурма с курицей)" },
-    { category: "food", file: "food/food_recept_shaurmy2.jpg", title: "Фуд-инфографика (Шаурма с шашлыком из говядины)" },
+    { category: "food", file: "food/food_sous_barbekyu.jpg", title: "Фуд-инфографика - Соус Барбекю" },
+    { category: "food", file: "food/food_sous_chesnochny.jpg", title: "Фуд-инфографика - Чесночный соус" },
+    { category: "food", file: "food/food_sous_ostry.jpg", title: "Фуд-инфографика - Острый соус" },
+    { category: "food", file: "food/food_sous_syrny.jpg", title: "Фуд-инфографика - Сырный соус)" },
+    { category: "food", file: "food/food_recept_shaurmy.jpg", title: "Фуд-инфографика - Шаурма с курицей" },
+    { category: "food", file: "food/food_recept_shaurmy2.jpg", title: "Фуд-инфографика - Шаурма с шашлыком из говядины" },
     { category: "food", file: "food/food_banner_shaurmy.jpg", title: "Шаурма (баннер)" },
     { category: "food", file: "food/food_banner_shaurmy_2.jpg", title: "Шаурма (баннер) 2" },
     { category: "food", file: "food/food_banner_shaurmy_3.jpg", title: "Шаурма (баннер) 3" },
@@ -51,11 +51,11 @@ const galleryData = [
     
 
     // УПАКОВКА (images/packaging/)
-    { category: "packaging", file: "packaging/etiketka_ledenec_morojenoe.jpg", title: "Дизайн упаковки (леденец-мороженое)" },
-    { category: "packaging", file: "packaging/plastyr.jpg", title: "Дизайн упаковки (пластырь)" },
-    { category: "packaging", file: "packaging/etiketka_krem.jpg", title: "Верстка этикетки (крем)" },
-    { category: "packaging", file: "packaging/etiketka_pudra.jpg", title: "Верстка этикетки (энзимная пудра)" },
-    { category: "packaging", file: "packaging/upakovka1.jpg", title: "Дизайн упаковки (корм для черепах)" },
+    { category: "packaging", file: "packaging/etiketka_ledenec_morojenoe.jpg", title: "Дизайн упаковки «Леденец-мороженое" },
+    { category: "packaging", file: "packaging/plastyr.jpg", title: "Дизайн упаковки «Пластырь для коленей»" },
+    { category: "packaging", file: "packaging/etiketka_krem.jpg", title: "Верстка этикетки «Увлажняющий крем»" },
+    { category: "packaging", file: "packaging/etiketka_pudra.jpg", title: "Верстка этикетки «Энзимная пудра»" },
+    { category: "packaging", file: "packaging/upakovka1.jpg", title: "Дизайн упаковки «Корм для черепах»" },
 
     // ПОЛИГРАФИЯ (images/polygraphy/)
     { category: "polygraphy", file: "polygraphy/postcard_novy_god_1.jpg", title: "Новогодняя открытка 1" },
@@ -65,13 +65,13 @@ const galleryData = [
     { category: "polygraphy", file: "polygraphy/postcard_novy_god_5.jpg", title: "Новогодняя открытка 5" },
     { category: "polygraphy", file: "polygraphy/postcard_novy_god_6.jpg", title: "Новогодняя открытка 6" },
     { category: "polygraphy", file: "polygraphy/postcard_novy_god_7.jpg", title: "Новогодняя открытка 7" },
-    { category: "polygraphy", file: "polygraphy/postcard_9may.jpg", title: "Открытка 9 Мая" },
+    { category: "polygraphy", file: "polygraphy/postcard_9may.jpg", title: "Открытка «9 Мая»" },
 
     // ПРЕЗЕНТАЦИИ (images/presentations/)
     { category: "presentations", file: "presentations/presentation_kp.jpg", title: "Коммерческое предложение" },
 
     // СОЦСЕТИ (images/social/)
-    { category: "social", file: "social/cover1.jpg", title: "Оформление ВК" },
+    { category: "social", file: "social/cover1.jpg", title: "Оформление сообщества ВК - Брендовая одежда" },
     { category: "social", file: "social/cover2.jpg", title: "Оформление ВК" },
     { category: "social", file: "social/cover3.jpg", title: "Оформление ВК" },
     { category: "social", file: "social/cover4.jpg", title: "Оформление ВК" },
