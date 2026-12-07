@@ -277,36 +277,41 @@
         }
 
         .gallery-item {
-            background: #fff;
-            border-radius: 10px;
-            overflow: hidden;
-            box-shadow: 0 5px 15px rgba(0, 0, 0, .1);
-            cursor: pointer;
-            transition: transform .3s;
-            display: flex;
-            flex-direction: column;
-        }
-
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+    cursor: pointer;
+    transition: transform .3s;
+    display: flex;
+    flex-direction: column;
+    height: 350px;
+}
         .gallery-item:hover {
             transform: translateY(-5px);
         }
 
         .gallery-item img {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-            display: block;
-        }
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    background: #f0f0f0;
+    display: block;
+}
 
-        .gallery-item-title {
-            padding: 10px;
-            text-align: center;
-            font-weight: bold;
-            font-size: 0.9em;
-            color: #555;
-            flex-grow: 1;
-        }
-
+     .gallery-item-title {
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 0.9em;
+    color: #555;
+    flex: 1;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
         /* Modal */
         .modal {
             display: none;
