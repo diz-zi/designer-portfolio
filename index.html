@@ -679,6 +679,10 @@
         height: auto !important;
         aspect-ratio: 4 / 3;
     }
+
+    #gallery-grid {
+    grid-template-columns: 1fr !important;
+}
         section {
         padding: 2rem 1rem;
     }
@@ -686,6 +690,11 @@
     footer {
         margin-top: 2rem;
         padding: 2rem 1rem;
+    }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+    #gallery-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
     }
 }
         
@@ -938,7 +947,7 @@ document.addEventListener('DOMContentLoaded', () => {
         // Внешний контейнер (не прокручивается)
       grid.style.display = 'grid';
       grid.style.gap = '20px';
-      grid.style.gridTemplateColumns = 'repeat(auto-fit, minmax(300px, 1fr))';
+      grid.style.gridTemplateColumns = 'repeat(3, 1fr)';
       grid.style.padding = '20px 0';
       grid.style.position = 'relative';
       grid.style.overflow = 'visible';
