@@ -664,14 +664,6 @@
     aspect-ratio: 4 / 3;
 }
 
-/* Карточки в ленте остаются фиксированными (300px) */
-.gallery-item:not(.category-item) {
-    width: 300px;
-    min-width: 300px;
-    max-width: 300px;
-    height: 275px;
-}
-
 /* Мобильная адаптация: все карточки резиновые */
 @media (max-width: 768px) {
     .gallery-item,
@@ -936,13 +928,13 @@ document.addEventListener('DOMContentLoaded', () => {
         currentIndex = 0;
 
         // Внешний контейнер (не прокручивается)
-        grid.style.display = 'flex';
-        grid.style.alignItems = 'center';
-        grid.style.gap = '20px';
-        grid.style.padding = '20px 0';
-        grid.style.position = 'relative';
-        grid.style.overflow = 'visible';
-        grid.innerHTML = '';
+      grid.style.display = 'grid';
+      grid.style.gap = '20px';
+      grid.style.gridTemplateColumns = 'repeat(auto-fit, minmax(300px, 1fr))';
+      grid.style.padding = '20px 0';
+      grid.style.position = 'relative';
+      grid.style.overflow = 'visible';
+      grid.innerHTML = '';
 
         // Кнопка "Назад"
         const prevBtnCat = document.createElement('button');
