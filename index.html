@@ -968,13 +968,14 @@ document.addEventListener('DOMContentLoaded', () => {
         // Настройка контейнера (лента)
         grid.style.display = 'flex';
         grid.style.gap = '20px';
-        grid.style.overflowX = 'auto'; // Горизонтальная прокрутка
+        grid.style.overflowX = 'auto';
         grid.style.padding = '20px 0';
         grid.style.position = 'relative';
         grid.style.scrollBehavior = 'smooth';
+        grid.style.scrollSnapType = 'x mandatory'; // <--- ДОБАВЛЕНО: прилипание
         grid.innerHTML = '';
 
-        // Скрываем полосу прокрутки (опционально)
+        // Скрываем полосу прокрутки
         const style = document.createElement('style');
         style.innerHTML = `#gallery-grid::-webkit-scrollbar { display: none; }`;
         document.head.appendChild(style);
@@ -1004,10 +1005,9 @@ document.addEventListener('DOMContentLoaded', () => {
         currentItems.forEach((item, index) => {
             const div = document.createElement('div');
             div.className = 'gallery-item';
-            // Ширина карточки: на десктопе 1/3, на мобильном 100%
             div.style.flex = '0 0 auto';
-            div.style.width = 'calc(33.33% - 14px)'; // 3 в ряд
-            div.style.scrollSnapAlign = 'start';
+            div.style.width = 'calc(33.33% - 14px)';
+            div.style.scrollSnapAlign = 'start'; // <--- ДОБАВЛЕНО: прилипание
             div.innerHTML = `
                 <img src="images/${item.file}" alt="${item.title}" loading="lazy">
                 <div class="gallery-item-title">${item.title}</div>
@@ -1025,6 +1025,9 @@ document.addEventListener('DOMContentLoaded', () => {
             b.classList.remove('active');
             if (b.textContent === (catNames[cat] || cat)) b.classList.add('active');
         });
+
+        // Прокручиваем к галерее (чтобы не улетать к услугам)
+        document.getElementById('gallery').scrollIntoView({ behavior: 'smooth' });
     }
     // 3. Кнопки-фильтры
     const allCats = ['all', ...categories];
