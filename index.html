@@ -1005,6 +1005,13 @@ document.addEventListener('DOMContentLoaded', () => {
         // Добавляем кнопки поверх
         grid.appendChild(prevBtnCat);
         grid.appendChild(nextBtnCat);
+                 
+          prevBtnCat.onclick = () => {
+            grid.scrollBy({ left: -350, behavior: 'smooth' });
+        };
+        nextBtnCat.onclick = () => {
+            grid.scrollBy({ left: 350, behavior: 'smooth' });
+        };
         
         // Подсвечиваем кнопку
         document.querySelectorAll('.filter-btn').forEach(b => {
@@ -1013,14 +1020,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    function scrollCategory(direction) {
-        const track = document.getElementById('category-track');
-        if (!track) return;
-        const firstCard = track.querySelector('.gallery-item');
-        if (!firstCard) return;
-        const cardWidth = firstCard.offsetWidth + 20;
-        track.scrollBy({ left: direction * cardWidth, behavior: 'smooth' });
-    }
+
     // 3. Кнопки-фильтры
     const allCats = ['all', ...categories];
     allCats.forEach(cat => {
