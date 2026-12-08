@@ -939,7 +939,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const categories = [...new Set(galleryData.map(item => item.category))].filter(c => c !== 'all');
 
     // 1. Обзор категорий
-    function renderCategoriesOverview() {
+        function renderCategoriesOverview() {
         grid.innerHTML = '';
         grid.style.display = 'grid';
         grid.style.gridTemplateColumns = 'repeat(auto-fit, minmax(320px, 1fr))';
@@ -959,79 +959,58 @@ document.addEventListener('DOMContentLoaded', () => {
             grid.appendChild(div);
         });
     }
-
     // 2. Открытие категории (лента с кнопками)
-    function openCategory(cat) {
+      function openCategory(cat) {
         currentItems = galleryData.filter(item => item.category === cat);
         currentIndex = 0;
 
-        // Внешний контейнер (не прокручивается)
-      grid.style.display = 'grid';
-      grid.style.gap = '20px';
-      grid.style.gridTemplateColumns = 'repeat(3, 1fr)';
-      grid.style.padding = '20px 0';
-      grid.style.position = 'relative';
-      grid.style.overflow = 'visible';
-      grid.innerHTML = '';
+        // Настройка контейнера
+        grid.style.display = 'grid';
+        grid.style.gridTemplateColumns = 'repeat(3, 1fr)';
+        grid.style.gap = '20px';
+        grid.style.padding = '20px 0';
+        grid.style.position = 'relative';
+        grid.style.overflow = 'visible';
+        grid.innerHTML = '';
 
-        // Кнопка "Назад"
+        // Кнопки навигации
         const prevBtnCat = document.createElement('button');
         prevBtnCat.className = 'modal-nav prev';
         prevBtnCat.innerHTML = '&#10094;';
-        prevBtnCat.style.left = '0';
-        prevBtnCat.style.position = 'absolute';
+        prevBtnCat.style.left = '5px';
         prevBtnCat.style.zIndex = '10';
         prevBtnCat.style.display = 'flex';
         prevBtnCat.onclick = () => scrollCategory(-1);
 
-        // Кнопка "Вперед"
         const nextBtnCat = document.createElement('button');
         nextBtnCat.className = 'modal-nav next';
         nextBtnCat.innerHTML = '&#10095;';
-        nextBtnCat.style.right = '0';
-        nextBtnCat.style.position = 'absolute';
+        nextBtnCat.style.right = '5px';
         nextBtnCat.style.zIndex = '10';
         nextBtnCat.style.display = 'flex';
         nextBtnCat.onclick = () => scrollCategory(1);
 
-        // Внутренний контейнер (прокручивается)
-        const track = document.createElement('div');
-        track.id = 'category-track';
-        track.style.display = 'flex';
-        track.style.gap = '20px';
-        track.style.overflowX = 'auto'; // Прокрутка
-        track.style.scrollSnapType = 'x mandatory'; // Прилипание
-        track.style.scrollBehavior = 'smooth';
-        track.style.scrollbarWidth = 'none'; // Скрываем полосу прокрутки (Firefox)
-        track.style.msOverflowStyle = 'none'; // Скрываем (IE/Edge)
-        track.style.padding = '0 50px'; // Отступы, чтобы кнопки не перекрывали карточки
-
-        // Скрываем полосу прокрутки в Chrome/Safari
-        const style = document.createElement('style');
-        style.innerHTML = `#category-track::-webkit-scrollbar { display: none; }`;
-        document.head.appendChild(style);
-
+        // Создаем карточки
         currentItems.forEach((item, index) => {
             const div = document.createElement('div');
             div.className = 'gallery-item';
-            div.style.scrollSnapAlign = 'start';
             div.innerHTML = `
                 <img src="images/${item.file}" alt="${item.title}" loading="lazy">
                 <div class="gallery-item-title">${item.title}</div>
             `;
             div.onclick = () => openModal(index);
-            track.appendChild(div);
+            grid.appendChild(div);
         });
 
+        // Добавляем кнопки поверх
         grid.appendChild(prevBtnCat);
-        grid.appendChild(track);
         grid.appendChild(nextBtnCat);
-
+        
+        // Подсвечиваем кнопку
         document.querySelectorAll('.filter-btn').forEach(b => {
             b.classList.remove('active');
             if (b.textContent === (catNames[cat] || cat)) b.classList.add('active');
         });
-        document.getElementById('gallery').scrollIntoView({ behavior: 'smooth' });
     }
 
     function scrollCategory(direction) {
