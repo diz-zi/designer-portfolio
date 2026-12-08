@@ -961,7 +961,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
     // 2. Открытие категории (лента с кнопками)
-          function openCategory(cat) {
+       function openCategory(cat) {
         currentItems = galleryData.filter(item => item.category === cat);
         currentIndex = 0;
 
@@ -1026,7 +1026,6 @@ document.addEventListener('DOMContentLoaded', () => {
             if (b.textContent === (catNames[cat] || cat)) b.classList.add('active');
         });
     }
-
     // 3. Кнопки-фильтры
     const allCats = ['all', ...categories];
     allCats.forEach(cat => {
