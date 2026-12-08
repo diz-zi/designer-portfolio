@@ -882,7 +882,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (!firstItem) return;
 
             const div = document.createElement('div');
-            didiv.className = 'gallery-item category-item';v.className = 'gallery-item';
+            div.className = 'gallery-item category-item';
             div.innerHTML = `
                 <img src="images/${firstItem.file}" alt="${catNames[cat] || cat}" loading="lazy">
                 <div class="gallery-item-title" style="font-size: 1.1rem; padding: 15px;">${catNames[cat] || cat}</div>
