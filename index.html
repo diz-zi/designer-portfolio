@@ -1014,8 +1014,6 @@ document.addEventListener('DOMContentLoaded', () => {
         currentItems.forEach((item, index) => {
             const div = document.createElement('div');
             div.className = 'gallery-item';
-            div.style.minWidth = 'calc(33.33% - 14px)'; // 3 карточки на десктопе
-            div.style.flex = '0 0 auto';
             div.style.scrollSnapAlign = 'start';
             div.innerHTML = `
                 <img src="images/${item.file}" alt="${item.title}" loading="lazy">
