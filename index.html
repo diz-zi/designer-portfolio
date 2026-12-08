@@ -697,7 +697,28 @@
         grid-template-columns: repeat(2, 1fr) !important;
     }
 }
-        
+
+     /* Стрелки в ленте и модалке: полупрозрачные, по краям */
+#gallery-grid .modal-nav,
+#imageModal .modal-nav {
+    opacity: 0.4;
+    transition: opacity 0.3s;
+}
+
+#gallery-grid .modal-nav:hover,
+#imageModal .modal-nav:hover {
+    opacity: 1;
+}
+
+#gallery-grid .modal-nav.prev,
+#imageModal .modal-nav.prev {
+    left: 5px;
+}
+
+#gallery-grid .modal-nav.next,
+#imageModal .modal-nav.next {
+    right: 5px;
+}   
     </style>
 </head>
 
