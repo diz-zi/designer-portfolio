@@ -994,7 +994,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // 1. Обзор категорий
         function renderCategoriesOverview() {
         grid.innerHTML = '';
-        grid.style.display = 'flex';
+        grid.style.display = 'grid';
         grid.style.gridTemplateColumns = 'repeat(auto-fit, minmax(320px, 1fr))';
         grid.style.gap = '20px';
 
@@ -1016,7 +1016,14 @@ document.addEventListener('DOMContentLoaded', () => {
          function openCategory(cat) {
         currentItems = galleryData.filter(item => item.category === cat);
         currentIndex = 0;
-
+        // Настройка контейнера (лента)
+        grid.style.display = 'flex';
+        grid.style.gap = '20px';
+        grid.style.overflowX = 'auto';
+        grid.style.padding = '20px 0';
+        grid.style.position = 'relative';
+        grid.style.scrollBehavior = 'smooth';
+        grid.style.scrollSnapType = 'x mandatory';
         grid.innerHTML = '';
 
         // Создаем карточки
