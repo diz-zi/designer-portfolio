@@ -1012,6 +1012,23 @@ document.addEventListener('DOMContentLoaded', () => {
             grid.appendChild(div);
         });
     }
+        // 3. Кнопки-фильтры
+    const allCats = ['all', ...categories];
+    allCats.forEach(cat => {
+        const btn = document.createElement('button');
+        btn.className = 'filter-btn' + (cat === 'all' ? ' active' : '');
+        btn.textContent = catNames[cat] || cat;
+        btn.onclick = () => {
+            if (cat === 'all') {
+                renderCategoriesOverview();
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+            } else {
+                openCategory(cat);
+            }
+        };
+        filtersContainer.appendChild(btn);
+    });
     // 2. Открытие категории (лента с кнопками)
          function openCategory(cat) {
         currentItems = galleryData.filter(item => item.category === cat);
