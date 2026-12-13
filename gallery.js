@@ -86,7 +86,7 @@ const galleryData = [
      { category: "kids", file: "kids/plakat2.jpg", title: "Плакат к 1 сентября" },
 
     // УПАКОВКА (images/packaging/)
-    { category: "packaging", file: "packaging/etiketka_ledenec_morojenoe.jpg", title: "Дизайн и верстка упаковки «Леденец-мороженое" },
+    { category: "packaging", file: "packaging/etiketka_ledenec_morojenoe.jpg", title: "Дизайн и верстка упаковки «Леденец-мороженое»" },
     { category: "packaging", file: "packaging/upakovka_podarkov_k_n_godu.jpg", title: "Дизайн упаковки новогодних подарков (интерактивный просмотр)", link: "https://diz-zi.github.io/designer-portfolio/pages/Novy_god_upakovka_podarkov.html" },
     { category: "packaging", file: "packaging/upakovka.jpg", title: "Верстка упаковки «Лакомства для собак»" },
     { category: "packaging", file: "packaging/plastyr.jpg", title: "Дизайн и верстка упаковки «Пластырь для коленей»" },
