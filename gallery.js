@@ -104,10 +104,10 @@ const galleryData = [
     { category: "polygraphy", file: "polygraphy/postcard_novy_god_7.jpg", title: "Новогодняя открытка" },
     { category: "polygraphy", file: "polygraphy/postcard_8_marta.jpg", title: "Открытка «8 Марта»" },
     { category: "polygraphy", file: "polygraphy/postcard_9may.jpg", title: "Открытка «9 Мая»" },
-    { category: "polygraphy", file: "polygraphy/vkladysh1.jpg", title: "Вкладыш в товар»" },
-    { category: "polygraphy", file: "polygraphy/vkladysh2.jpg", title: "Вкладыш в товар»" },
-    { category: "polygraphy", file: "polygraphy/vkladysh3.jpg", title: "Вкладыш в товар»" },
-    { category: "polygraphy", file: "polygraphy/muzyka.jpg", title: "Дизайн обложки музыкального альбома»" },
+    { category: "polygraphy", file: "polygraphy/vkladysh1.jpg", title: "Вкладыш в товар" },
+    { category: "polygraphy", file: "polygraphy/vkladysh2.jpg", title: "Вкладыш в товар" },
+    { category: "polygraphy", file: "polygraphy/vkladysh3.jpg", title: "Вкладыш в товар" },
+    { category: "polygraphy", file: "polygraphy/muzyka.jpg", title: "Дизайн обложки музыкального альбома" },
 
     // ПРЕЗЕНТАЦИИ (images/presentations/)
     { category: "presentations", file: "presentations/presentation_kp.jpg", title: "Коммерческое предложение" },
