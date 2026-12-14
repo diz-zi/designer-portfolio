@@ -61,15 +61,15 @@ const galleryData = [
     { category: "infografika", file: "infografika/kartochki_naushniki.jpg", title: "Инфографика - Наушники" }, 
 
     // ФУД (images/food/)
-    { category: "food", file: "food/kokteyl_novogodny.jpg", title: "Коктейль Новогодний - Шампанское" },
-    { category: "food", file: "food/kokteyl_zimny.jpg", title: "Коктейль Зимний - Сидр" },
-    { category: "food", file: "food/kokteyl_svejest.jpg", title: "Коктейль Свежесть - Тоник" },
-    { category: "food", file: "food/kokteyl_letny.jpg", title: "Коктейль Летний - Игристое" },
+    { category: "food", file: "food/kokteyl_novogodny.jpg", title: "Коктейль «Новогодний» - Шампанское" },
+    { category: "food", file: "food/kokteyl_zimny.jpg", title: "Коктейль «Зимний» - Сидр" },
+    { category: "food", file: "food/kokteyl_svejest.jpg", title: "Коктейль «Свежесть» - Тоник" },
+    { category: "food", file: "food/kokteyl_letny.jpg", title: "Коктейль «Летний» - Игристое" },
     { category: "food", file: "food/salat_d_kapriz.jpg", title: "Салат «Дамский каприз»" },
     { category: "food", file: "food/food_sous_barbekyu.jpg", title: "Фуд-инфографика - Соус Барбекю" },
     { category: "food", file: "food/food_sous_chesnochny.jpg", title: "Фуд-инфографика - Чесночный соус" },
     { category: "food", file: "food/food_sous_ostry.jpg", title: "Фуд-инфографика - Острый соус" },
-    { category: "food", file: "food/food_sous_syrny.jpg", title: "Фуд-инфографика - Сырный соус)" },
+    { category: "food", file: "food/food_sous_syrny.jpg", title: "Фуд-инфографика - Сырный соус" },
     { category: "food", file: "food/food_recept_shaurmy.jpg", title: "Фуд-инфографика - Шаурма с курицей" },
     { category: "food", file: "food/food_recept_shaurmy2.jpg", title: "Фуд-инфографика - Шаурма с шашлыком из говядины" },
     { category: "food", file: "food/food_banner_shaurmy.jpg", title: "Шаурма (баннер)" },
@@ -79,7 +79,7 @@ const galleryData = [
     
 
     // ДЕТСКОЕ (images/kids/)
-    { category: "kids", file: "kids/kids_konik_gorbunok.jpg", title: " Развивающий плакат Конёк-Горбунок" },
+    { category: "kids", file: "kids/kids_konik_gorbunok.jpg", title: "Развивающий плакат Конёк-Горбунок" },
     { category: "kids", file: "kids/kids_rasrkaska_preview.jpg", title: "Раскраска «Дождик в лесу» (интерактивный просмотр)", link: "https://diz-zi.github.io/designer-portfolio/pages/raskraska.html" },
     { category: "kids", file: "kids/kids_ugaday_skazku.jpg", title: "Развивающий плакат Гуси-лебеди" },
      { category: "kids", file: "kids/plakat2.jpg", title: "Плакат к 1 сентября" },
