@@ -66,6 +66,7 @@ const galleryData = [
     { category: "food", file: "food/kokteyl_svejest.jpg", title: "Коктейль «Свежесть» - Тоник" },
     { category: "food", file: "food/kokteyl_letny.jpg", title: "Коктейль «Летний» - Игристое" },
     { category: "food", file: "food/salat_d_kapriz.jpg", title: "Салат «Дамский каприз»" },
+    { category: "food", file: "food/salat_ogurec_s_gor.jpg", title: "Салат «Огуречный с горчицей»" },
     { category: "food", file: "food/food_sous_barbekyu.jpg", title: "Фуд-инфографика - Соус Барбекю" },
     { category: "food", file: "food/food_sous_chesnochny.jpg", title: "Фуд-инфографика - Чесночный соус" },
     { category: "food", file: "food/food_sous_ostry.jpg", title: "Фуд-инфографика - Острый соус" },
