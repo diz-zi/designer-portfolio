@@ -1192,6 +1192,8 @@ document.addEventListener('DOMContentLoaded', () => {
             b.classList.remove('active');
             if (b.textContent === (catNames[cat] || cat)) b.classList.add('active');
         });
+             
+       grid.scrollLeft = 0; // Сбрасываем прокрутку в начало      
 
         // Прокручиваем к галерее
         document.getElementById('gallery').scrollIntoView({ behavior: 'smooth' });
