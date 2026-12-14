@@ -57,7 +57,6 @@ const galleryData = [
     { category: "infografika", file: "infografika/kartochki_multimetr.jpg", title: "Инфографика - Мультиметр" }, 
     { category: "infografika", file: "infografika/kartochki_multimetr2.jpg", title: "Инфографика - Мультиметр" }, 
     { category: "infografika", file: "infografika/kartochki_multimetr3.jpg", title: "Инфографика - Мультиметр" }, 
-    { category: "infografika", file: "infografika/kartochki_skaner.jpg", title: "Инфографика - Сканер" }, 
     { category: "infografika", file: "infografika/syvorotka.jpg", title: "Инфографика - Сыворотка" }, 
     { category: "infografika", file: "infografika/kartochki_naushniki.jpg", title: "Инфографика - Наушники" }, 
 
