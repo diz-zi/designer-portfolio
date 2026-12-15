@@ -89,8 +89,6 @@ const galleryData = [
     { category: "polygraphy", file: "polygraphy/postcard_novy_god_6.jpg", title: "Новогодняя открытка" },
     { category: "polygraphy", file: "polygraphy/postcard_novy_god_7.jpg", title: "Новогодняя открытка" },
     { category: "polygraphy", file: "polygraphy/postcard_9may.jpg", title: "Открытка «9 Мая»" },
-    { category: "polygraphy", file: "polygraphy/vkladysh1.jpg", title: "Вкладыш в товар" },
-    { category: "polygraphy", file: "polygraphy/vkladysh2.jpg", title: "Вкладыш в товар" },
     { category: "polygraphy", file: "polygraphy/vkladysh3.jpg", title: "Вкладыш в товар" },
 
     // ПРЕЗЕНТАЦИИ (images/presentations/)
