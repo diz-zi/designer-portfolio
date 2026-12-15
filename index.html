@@ -870,6 +870,24 @@
     background: transparent !important;
     color: #333; /* Темный текст */
 }
+
+/* Логотип в галерее (слева внизу, под карточками) */
+.gallery-logo {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    width: 60px; /* Размер логотипа */
+    height: auto;
+    z-index: 1; /* Под карточками */
+    opacity: 0.9;
+    pointer-events: none; /* Чтобы не мешал кликам */
+}
+
+/* Карточки — над логотипом */
+.gallery-item {
+    z-index: 2;
+    position: relative;
+}        
     </style>
 </head>
 
