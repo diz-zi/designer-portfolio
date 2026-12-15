@@ -66,10 +66,10 @@ const galleryData = [
     
 
     // ДЕТСКОЕ (images/kids/)
-    { category: "kids", file: "kids/kids_konik_gorbunok.jpg", title: "Развивающий плакат Конёк-Горбунок" },
     { category: "kids", file: "kids/kids_rasrkaska_preview.jpg", title: "Раскраска «Дождик в лесу» (интерактивный просмотр)", link: "https://diz-zi.github.io/designer-portfolio/pages/raskraska.html" },
+    { category: "kids", file: "kids/kids_konik_gorbunok.jpg", title: "Развивающий плакат Конёк-Горбунок" },
     { category: "kids", file: "kids/kids_ugaday_skazku.jpg", title: "Развивающий плакат Гуси-лебеди" },
-     { category: "kids", file: "kids/plakat2.jpg", title: "Плакат к 1 сентября" },
+    { category: "kids", file: "kids/plakat2.jpg", title: "Плакат к 1 сентября" },
 
     // УПАКОВКА (images/packaging/)
     { category: "packaging", file: "packaging/etiketka_ledenec_morojenoe.jpg", title: "Дизайн и верстка упаковки «Леденец-мороженое»" },
