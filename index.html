@@ -871,6 +871,30 @@
     color: #333; /* Темный текст */
 }
 
+  /* Карточка: позиционирование для логотипа */
+.gallery-item {
+    position: relative;
+}
+
+/* Логотип в каждой карточке (под картинкой) */
+.gallery-item::before {
+    content: "";
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    width: 50px;
+    height: 50px;
+    background: url('images/logo.png') no-repeat center/contain;
+    z-index: 1;
+    opacity: 0.9;
+    pointer-events: none;
+}
+
+/* Картинка — над логотипом (если нужно) */
+.gallery-item img {
+    position: relative;
+    z-index: 2;
+} 
     </style>
 </head>
 
