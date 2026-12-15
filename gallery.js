@@ -23,7 +23,6 @@ const galleryData = [
 
     // ИНФОГРАФИКА (images/infografika/)
     { category: "infografika", file: "infografika/infografika_serebro.jpg", title: "Инфографика - Серебряная цепочка" }, 
-    { category: "infografika", file: "infografika/infografika_serebro2.jpg", title: "Инфографика - Серебряная цепочка" },
     { category: "infografika", file: "infografika/infografika_fen.jpg", title: "Инфографика - Фен/выпрямитель" }, 
     { category: "infografika", file: "infografika/infografika_jensky_kostym1.jpg", title: "Инфографика - Женский костюм" },
     { category: "infografika", file: "infografika/infografika_jensky_kostym2.jpg", title: "A-B тесты Женский костюм" },
@@ -123,7 +122,6 @@ const galleryData = [
     { category: "social", file: "social/master.jpg", title: "Оформление сообщества ВК - Мастер на все руки" },
     { category: "social", file: "social/uyut.jpg", title: "Оформление сообщества ВК - Товары для дома и уюта" },
     { category: "social", file: "social/kiber.jpg", title: "Оформление сообщества ВК - Киберкафе" },
-    { category: "social", file: "social/matreshka.jpg", title: "Оформление сообщества ВК - Магазин новогодних подарков" },
     { category: "social", file: "social/matreshka2.jpg", title: "Оформление сообщества ВК - Магазин новогодних подарков" }
 
 ];
