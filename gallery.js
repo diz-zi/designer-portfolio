@@ -32,7 +32,7 @@ const galleryData = [
     { category: "infografika", file: "infografika/infografika_topik.jpg", title: "Инфографика - Топик" },
     { category: "infografika", file: "infografika/infografika_kardigan.webp", title: "Инфографика - Кардиган" },
     { category: "infografika", file: "infografika/infografika_tapki.webp", title: "Инфографика - Тапочки" }, 
-    { category: "infografika", file: "infografika/infografika_uggi.jpg", title: "Инфографика - Угги" },
+    { category: "infografika", file: "infografika/infografika_uggi.webp", title: "Инфографика - Угги" },
     { category: "infografika", file: "infografika/infografika_pylesos.jpg", title: "Инфографика - Пылесос" }, 
     { category: "infografika", file: "infografika/kartochka_aerogril.jpg", title: "Инфографика - Аэрогриль" }, 
     { category: "infografika", file: "infografika/infografika_kompressor.webp", title: "Инфографика - Компрессор" }, 
@@ -44,7 +44,7 @@ const galleryData = [
     { category: "infografika", file: "infografika/kartochki_shurupovert.webp", title: "Инфографика - Шуруповерт" }, 
     { category: "infografika", file: "infografika/kartochki_multimetr.webp", title: "Инфографика - Мультиметр" }, 
     { category: "infografika", file: "infografika/syvorotka.webp", title: "Инфографика - Сыворотка" }, 
-    { category: "infografika", file: "infografika/kartochki_naushniki.jpg", title: "Инфографика - Наушники" }, 
+    { category: "infografika", file: "infografika/kartochki_naushniki.webp", title: "Инфографика - Наушники" }, 
 
     // ФУД (images/food/)
     { category: "food", file: "food/kokteyl_novogodny.jpg", title: "Коктейль «Новогодний» - Шампанское" },
