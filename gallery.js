@@ -40,7 +40,7 @@ const galleryData = [
     { category: "infografika", file: "infografika/kartochka_kovrik.webp", title: "Инфографика - Коврик для мыши" }, 
     { category: "infografika", file: "infografika/kartochka_podokonnik.webp", title: "Инфографика - Подоконник" }, 
     { category: "infografika", file: "infografika/kartochki_belki.webp", title: "Инфографика - Садовая фигурка" },  
-    { category: "infografika", file: "infografika/kartochki_dveri3.webp", title: "Инфографика - Межкомнатная дверь" }, 
+    { category: "infografika", file: "infografika/kartochki_dveri.webp", title: "Инфографика - Межкомнатная дверь" }, 
     { category: "infografika", file: "infografika/kartochki_shurupovert.webp", title: "Инфографика - Шуруповерт" }, 
     { category: "infografika", file: "infografika/kartochki_multimetr.webp", title: "Инфографика - Мультиметр" }, 
     { category: "infografika", file: "infografika/syvorotka.webp", title: "Инфографика - Сыворотка" }, 
