@@ -82,14 +82,14 @@ const galleryData = [
     { category: "packaging", file: "packaging/upakovka1.jpg", title: "Дизайн и верстка упаковки «Корм для черепах»" },
 
     // ПОЛИГРАФИЯ (images/polygraphy/)
-    { category: "polygraphy", file: "polygraphy/postcard_novy_god_1.jpg", title: "Новогодняя открытка" },
-    { category: "polygraphy", file: "polygraphy/postcard_novy_god_2.jpg", title: "Новогодняя открытка" },
-    { category: "polygraphy", file: "polygraphy/postcard_novy_god_3.jpg", title: "Новогодняя открытка" },
-    { category: "polygraphy", file: "polygraphy/postcard_novy_god_5.jpg", title: "Новогодняя открытка" },
-    { category: "polygraphy", file: "polygraphy/postcard_novy_god_6.jpg", title: "Новогодняя открытка" },
-    { category: "polygraphy", file: "polygraphy/postcard_novy_god_7.jpg", title: "Новогодняя открытка" },
-    { category: "polygraphy", file: "polygraphy/postcard_9may.jpg", title: "Открытка «9 Мая»" },
-    { category: "polygraphy", file: "polygraphy/vkladysh3.jpg", title: "Вкладыш в товар" },
+    { category: "polygraphy", file: "polygraphy/postcard_novy_god_1.webp", title: "Новогодняя открытка" },
+    { category: "polygraphy", file: "polygraphy/postcard_novy_god_2.webp", title: "Новогодняя открытка" },
+    { category: "polygraphy", file: "polygraphy/postcard_novy_god_3.webp", title: "Новогодняя открытка" },
+    { category: "polygraphy", file: "polygraphy/postcard_novy_god_5.webp", title: "Новогодняя открытка" },
+    { category: "polygraphy", file: "polygraphy/postcard_novy_god_6.webp", title: "Новогодняя открытка" },
+    { category: "polygraphy", file: "polygraphy/postcard_novy_god_7.webp", title: "Новогодняя открытка" },
+    { category: "polygraphy", file: "polygraphy/postcard_9may.webp", title: "Открытка «9 Мая»" },
+    { category: "polygraphy", file: "polygraphy/vkladysh3.webp", title: "Вкладыш в товар" },
 
     // ПРЕЗЕНТАЦИИ (images/presentations/)
     { category: "presentations", file: "presentations/presentation_kp.jpg", title: "Коммерческое предложение" },
