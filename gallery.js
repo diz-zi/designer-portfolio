@@ -34,7 +34,7 @@ const galleryData = [
     { category: "infografika", file: "infografika/infografika_tapki.webp", title: "Инфографика - Тапочки" }, 
     { category: "infografika", file: "infografika/infografika_uggi.webp", title: "Инфографика - Угги" },
     { category: "infografika", file: "infografika/infografika_pylesos.jpg", title: "Инфографика - Пылесос" }, 
-    { category: "infografika", file: "infografika/kartochka_aerogril.jpg", title: "Инфографика - Аэрогриль" }, 
+    { category: "infografika", file: "infografika/kartochka_aerogril.webp", title: "Инфографика - Аэрогриль" }, 
     { category: "infografika", file: "infografika/infografika_kompressor.webp", title: "Инфографика - Компрессор" }, 
     { category: "infografika", file: "infografika/kartochka_mylo.webp", title: "Инфографика - Мыло ручной работы" }, 
     { category: "infografika", file: "infografika/kartochka_kovrik.webp", title: "Инфографика - Коврик для мыши" }, 
