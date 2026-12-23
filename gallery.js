@@ -27,7 +27,7 @@ const galleryData = [
     { category: "infografika", file: "infografika/infografika_jensky_kostym1.webp", title: "Инфографика - Женский костюм" },
     { category: "infografika", file: "infografika/infografika_jensky_kostym2.webp", title: "A-B тесты Женский костюм" },
     { category: "infografika", file: "infografika/kartochki_futbolki.jpg", title: "Визуализация товара на модели" },
-    { category: "infografika", file: "infografika/kartochka_futbolki2.jpg", title: "Анимация - Набор футболок", video: "https://vk.ru/video_ext.php?oid=583102287&id=456239083&hash=7230c8dfdf953d92ff&loop=1" }, 
+    { category: "infografika", file: "infografika/kartochka_futbolki2.webp", title: "Анимация - Набор футболок", video: "https://vk.ru/video_ext.php?oid=583102287&id=456239083&hash=7230c8dfdf953d92ff&loop=1" }, 
     { category: "infografika", file: "infografika/kartochka_pijak.webp", title: "Инфографика - Пиджак/Размерная сетка" },
     { category: "infografika", file: "infografika/infografika_topik.jpg", title: "Инфографика - Топик" },
     { category: "infografika", file: "infografika/infografika_kardigan.webp", title: "Инфографика - Кардиган" },
