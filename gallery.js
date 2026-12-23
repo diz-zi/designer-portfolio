@@ -23,7 +23,7 @@ const galleryData = [
 
     // ИНФОГРАФИКА (images/infografika/)
     { category: "infografika", file: "infografika/infografika_serebro.webp", title: "Инфографика - Серебряная цепочка" }, 
-    { category: "infografika", file: "infografika/infografika_fen.jpg", title: "Инфографика - Фен/выпрямитель" }, 
+    { category: "infografika", file: "infografika/infografika_fen.webp", title: "Инфографика - Фен/выпрямитель" }, 
     { category: "infografika", file: "infografika/infografika_jensky_kostym1.webp", title: "Инфографика - Женский костюм" },
     { category: "infografika", file: "infografika/infografika_jensky_kostym2.webp", title: "A-B тесты Женский костюм" },
     { category: "infografika", file: "infografika/kartochki_futbolki.jpg", title: "Визуализация товара на модели" },
