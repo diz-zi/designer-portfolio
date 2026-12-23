@@ -92,7 +92,7 @@ const galleryData = [
     { category: "polygraphy", file: "polygraphy/vkladysh.webp", title: "Вкладыш в товар" },
 
     // ПРЕЗЕНТАЦИИ (images/presentations/)
-    { category: "presentations", file: "presentations/presentation_kp.jpg", title: "Коммерческое предложение" },
+    { category: "presentations", file: "presentations/presentation_kp.webp", title: "Коммерческое предложение" },
 
     // СОЦСЕТИ (images/social/)
     { category: "social", file: "social/shumoizol.jpg", title: "Оформление сообщества ВК - Мастерская шумозашиты" },
